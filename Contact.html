@@ -1,0 +1,1588 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us - LuxeFurniture | Premium Home Furniture</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap');
+    
+    :root {
+      --primary-color: #8B4513;
+      --secondary-color: #D2B48C;
+      --accent-color: #CD853F;
+      --dark-brown: #654321;
+      --cream: #F5F5DC;
+      --white: #FFFFFF;
+      --text-dark: #2C1810;
+      --text-light: #6B4E3D;
+      --gold: #DAA520;
+      --success: #28a745;
+      --danger: #dc3545;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      line-height: 1.6;
+      color: var(--text-dark);
+      background-color: var(--cream);
+      overflow-x: hidden;
+    }
+
+
+
+    .footer-container {
+            background: linear-gradient(to bottom, var(--dark-brown), var(--primary-color));
+            color: var(--cream);
+            padding: 60px 0 0;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .footer-wave {
+            position: absolute;
+            top: -5px;
+            left: 0;
+            width: 100%;
+            overflow: hidden;
+            line-height: 0;
+        }
+
+        .footer-wave svg {
+            position: relative;
+            display: block;
+            width: calc(100% + 1.3px);
+            height: 55px;
+        }
+
+        .footer-wave .shape-fill {
+            fill: var(--cream);
+        }
+
+        .footer-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+        }
+
+        .footer-column {
+            padding: 20px;
+            opacity: 0;
+            transform: translateY(30px);
+            animation: fadeInUp 0.8s ease forwards;
+        }
+
+        .footer-column:nth-child(1) { animation-delay: 0.1s; }
+        .footer-column:nth-child(2) { animation-delay: 0.2s; }
+        .footer-column:nth-child(3) { animation-delay: 0.3s; }
+        .footer-column:nth-child(4) { animation-delay: 0.4s; }
+
+        .footer-logo {
+            display: flex;
+            align-items: center;
+            margin-bottom: 20px;
+        }
+
+        .footer-logo-icon {
+            font-size: 2.5rem;
+            color: var(--gold);
+            margin-right: 15px;
+        }
+
+        .footer-logo-text {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 2rem;
+            font-weight: 600;
+            color: var(--cream);
+        }
+
+        .footer-description {
+            font-size: 1rem;
+            margin-bottom: 25px;
+            color: var(--secondary-color);
+            line-height: 1.7;
+        }
+
+        .footer-heading {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 1.5rem;
+            font-weight: 600;
+            margin-bottom: 25px;
+            position: relative;
+            padding-bottom: 10px;
+            color: var(--cream);
+        }
+
+        .footer-heading::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 50px;
+            height: 2px;
+            background: var(--gold);
+            transition: width 0.5s ease;
+        }
+
+        .footer-column:hover .footer-heading::after {
+            width: 100px;
+        }
+
+        .footer-links {
+            list-style: none;
+        }
+
+        .footer-links li {
+            margin-bottom: 15px;
+        }
+
+        .footer-links a {
+            color: var(--secondary-color);
+            text-decoration: none;
+            font-size: 1rem;
+            display: flex;
+            align-items: center;
+            transition: all 0.3s ease;
+        }
+
+        .footer-links a i {
+            margin-right: 10px;
+            color: var(--gold);
+            font-size: 0.9rem;
+            transition: transform 0.3s ease;
+        }
+
+        .footer-links a:hover {
+            color: var(--cream);
+            transform: translateX(5px);
+        }
+
+        .footer-links a:hover i {
+            transform: translateX(3px);
+        }
+
+        .footer-contact-info {
+            list-style: none;
+        }
+
+        .footer-contact-info li {
+            margin-bottom: 20px;
+            display: flex;
+            align-items: flex-start;
+        }
+
+        .footer-contact-info i {
+            color: var(--gold);
+            font-size: 1.2rem;
+            margin-right: 15px;
+            margin-top: 3px;
+        }
+
+        .footer-contact-info span {
+            color: var(--secondary-color);
+            font-size: 1rem;
+            line-height: 1.6;
+        }
+
+        .footer-newsletter p {
+            color: var(--secondary-color);
+            margin-bottom: 20px;
+            font-size: 1rem;
+            line-height: 1.6;
+        }
+
+        .newsletter-form {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        .newsletter-input {
+            padding: 15px;
+            border: none;
+            border-radius: 5px;
+            background: rgba(255, 255, 255, 0.1);
+            color: var(--cream);
+            font-family: 'Inter', sans-serif;
+            transition: all 0.3s ease;
+        }
+
+        .newsletter-input:focus {
+            outline: none;
+            background: rgba(255, 255, 255, 0.15);
+            box-shadow: 0 0 0 2px var(--gold);
+        }
+
+        .newsletter-input::placeholder {
+            color: var(--secondary-color);
+        }
+
+        .newsletter-btn {
+            padding: 15px;
+            border: none;
+            border-radius: 5px;
+            background: var(--gold);
+            color: var(--text-dark);
+            font-family: 'Inter', sans-serif;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .newsletter-btn i {
+            margin-left: 8px;
+        }
+
+        .newsletter-btn:hover {
+            background: var(--accent-color);
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+        }
+
+        .social-links {
+            display: flex;
+            gap: 15px;
+            margin-top: 25px;
+        }
+
+        .social-link {
+            width: 45px;
+            height: 45px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.1);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--cream);
+            font-size: 1.2rem;
+            transition: all 0.3s ease;
+        }
+
+        .social-link:hover {
+            background: var(--gold);
+            color: var(--text-dark);
+            transform: translateY(-5px);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+        }
+
+        .footer-bottom {
+            background: var(--dark-brown);
+            padding: 25px 0;
+            margin-top: 60px;
+            text-align: center;
+            position: relative;
+        }
+
+        .footer-bottom::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80%;
+            height: 1px;
+            background: linear-gradient(to right, transparent, var(--gold), transparent);
+        }
+
+        .footer-bottom-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .payment-methods {
+            display: flex;
+            gap: 15px;
+            margin-bottom: 15px;
+        }
+
+        .payment-icon {
+            font-size: 1.8rem;
+            color: var(--secondary-color);
+            transition: all 0.3s ease;
+        }
+
+        .payment-icon:hover {
+            color: var(--gold);
+            transform: translateY(-3px);
+        }
+
+        .copyright {
+            color: var(--secondary-color);
+            font-size: 0.9rem;
+        }
+
+        .copyright a {
+            color: var(--gold);
+            text-decoration: none;
+            transition: all 0.3s ease;
+        }
+
+        .copyright a:hover {
+            text-decoration: underline;
+        }
+
+        /* Animations */
+        @keyframes fadeInUp {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* Responsive design */
+        @media (max-width: 992px) {
+            .footer-content {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 768px) {
+            .footer-content {
+                grid-template-columns: 1fr;
+                gap: 30px;
+            }
+            
+            .footer-column {
+                text-align: center;
+            }
+            
+            .footer-heading::after {
+                left: 50%;
+                transform: translateX(-50%);
+            }
+            
+            .footer-logo {
+                justify-content: center;
+            }
+            
+            .social-links {
+                justify-content: center;
+            }
+            
+            .footer-bottom-content {
+                flex-direction: column;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .footer-container {
+                padding: 40px 0 0;
+            }
+            
+            .footer-content {
+                padding: 0 15px;
+            }
+            
+            .footer-logo-text {
+                font-size: 1.8rem;
+            }
+            
+            .footer-heading {
+                font-size: 1.3rem;
+            }
+            
+            .newsletter-form {
+                flex-direction: column;
+            }
+        }
+
+    /* Navbar Styling */
+    .custom-navbar {
+      background: linear-gradient(135deg, rgba(255,255,255,0.95) 0%, rgba(245,245,220,0.95) 100%);
+      backdrop-filter: blur(20px);
+      border: none;
+      box-shadow: 0 8px 32px rgba(139, 69, 19, 0.1);
+      position: fixed;
+      top: 0;
+      width: 100%;
+      z-index: 1000;
+      transition: all 0.6s cubic-bezier(0.25, 0.8, 0.25, 1);
+      padding: 1rem 0;
+    }
+
+    .navbar-scrolled {
+      padding: 0.5rem 0;
+      background: linear-gradient(135deg, rgba(255,255,255,0.98) 0%, rgba(245,245,220,0.98) 100%);
+      box-shadow: 0 12px 40px rgba(139, 69, 19, 0.15);
+    }
+
+    .navbar-brand {
+      font-family: 'Playfair Display', serif;
+      font-weight: 700;
+      font-size: 2rem;
+      color: var(--primary-color) !important;
+      text-decoration: none;
+      position: relative;
+      transition: all 0.4s ease;
+    }
+
+    .navbar-brand:hover {
+      transform: translateY(-2px);
+      color: var(--dark-brown) !important;
+    }
+
+    .navbar-brand::after {
+      content: '';
+      position: absolute;
+      bottom: -5px;
+      left: 0;
+      width: 0;
+      height: 3px;
+      background: linear-gradient(45deg, var(--gold), var(--accent-color));
+      transition: width 0.4s ease;
+    }
+
+    .navbar-brand:hover::after {
+      width: 100%;
+    }
+
+    .navbar-nav .nav-item {
+      margin: 0 0.5rem;
+      position: relative;
+    }
+
+    .navbar-nav .nav-link {
+      font-weight: 500;
+      color: var(--text-dark) !important;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      padding: 0.75rem 1.25rem !important;
+      border-radius: 25px;
+      transition: all 0.4s cubic-bezier(0.25, 0.8, 0.25, 1);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .navbar-nav .nav-link::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: -100%;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(45deg, var(--primary-color), var(--accent-color));
+      transition: left 0.4s ease;
+      z-index: -1;
+    }
+
+    .navbar-nav .nav-link:hover {
+      color: var(--white) !important;
+      transform: translateY(-3px);
+      box-shadow: 0 8px 25px rgba(139, 69, 19, 0.3);
+    }
+
+    .navbar-nav .nav-link:hover::before {
+      left: 0;
+    }
+
+    .navbar-nav .nav-link.active {
+      background: linear-gradient(45deg, var(--primary-color), var(--accent-color));
+      color: var(--white) !important;
+      box-shadow: 0 6px 20px rgba(139, 69, 19, 0.25);
+    }
+
+    /* Page Header */
+    .page-header {
+      background:  
+                  url('https://images.unsplash.com/photo-1586023492125-27b2c045efd7?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80');
+      background-size: cover;
+      background-position: center;
+      height: 80vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--white);
+      text-align: center;
+      margin-top: 80px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .page-header::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: linear-gradient(45deg, transparent, rgba(218, 165, 32, 0.1));
+      animation: shimmer 3s ease-in-out infinite alternate;
+    }
+
+    .page-header-content h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: 4rem;
+      font-weight: 700;
+      margin-bottom: 1rem;
+      text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+      animation: slideInUp 1s ease-out;
+    }
+
+    .page-header-content p {
+      font-size: 1.3rem;
+      font-weight: 300;
+      opacity: 0.9;
+      animation: slideInUp 1s ease-out 0.3s both;
+    }
+
+    .breadcrumb-nav {
+      background: var(--white);
+      padding: 1rem 0;
+      box-shadow: 0 2px 10px rgba(139, 69, 19, 0.1);
+    }
+
+    .breadcrumb {
+      background: none;
+      margin: 0;
+    }
+
+    .breadcrumb-item {
+      font-weight: 500;
+    }
+
+    .breadcrumb-item.active {
+      color: var(--primary-color);
+    }
+
+    .breadcrumb-item a {
+      color: var(--text-light);
+      text-decoration: none;
+      transition: color 0.3s ease;
+    }
+
+    .breadcrumb-item a:hover {
+      color: var(--primary-color);
+    }
+
+    /* Contact Section */
+    .contact-section {
+      padding: 5rem 0;
+      background: linear-gradient(135deg, var(--white) 0%, var(--cream) 100%);
+    }
+
+    .section-title {
+      font-family: 'Playfair Display', serif;
+      font-size: 2.5rem;
+      font-weight: 700;
+      color: var(--primary-color);
+      text-align: center;
+      margin-bottom: 1rem;
+      position: relative;
+    }
+
+    .section-title::after {
+      content: '';
+      position: absolute;
+      bottom: -15px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 80px;
+      height: 4px;
+      background: linear-gradient(45deg, var(--gold), var(--accent-color));
+      border-radius: 2px;
+    }
+
+    .section-subtitle {
+      font-size: 1.1rem;
+      color: var(--text-light);
+      text-align: center;
+      margin-bottom: 3rem;
+      max-width: 600px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    /* Contact Cards */
+    .contact-card {
+      background: var(--white);
+      border-radius: 20px;
+      padding: 2.5rem;
+      box-shadow: 0 15px 50px rgba(139, 69, 19, 0.1);
+      transition: all 0.4s cubic-bezier(0.25, 0.8, 0.25, 1);
+      border: 1px solid rgba(139, 69, 19, 0.1);
+      height: 100%;
+      position: relative;
+      overflow: hidden;
+    }
+
+
+    #needhelp .contact-card {
+      background: var(--white);
+      border-radius: 20px;
+      padding: 2.5rem;
+      box-shadow: 0 15px 50px rgba(139, 69, 19, 0.1);
+      transition: all 0.4s cubic-bezier(0.25, 0.8, 0.25, 1);
+      border: 1px solid rgba(139, 69, 19, 0.1);
+      height: 50%;
+      position: relative;
+      overflow: hidden;
+    }
+
+
+    
+
+    .contact-card::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 4px;
+      background: linear-gradient(45deg, var(--gold), var(--accent-color));
+    }
+
+    .contact-card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 25px 70px rgba(139, 69, 19, 0.15);
+    }
+
+    .contact-icon {
+      width: 80px;
+      height: 80px;
+      background: linear-gradient(45deg, var(--primary-color), var(--accent-color));
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 1.5rem;
+      color: var(--white);
+      font-size: 2rem;
+      box-shadow: 0 10px 30px rgba(139, 69, 19, 0.3);
+      transition: all 0.4s ease;
+    }
+
+    .contact-card:hover .contact-icon {
+      transform: scale(1.1) rotate(10deg);
+    }
+
+    .contact-card h3 {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.5rem;
+      color: var(--primary-color);
+      margin-bottom: 1rem;
+      font-weight: 600;
+    }
+
+    .contact-card p {
+      color: var(--text-light);
+      line-height: 1.6;
+      margin-bottom: 1.5rem;
+    }
+
+    .contact-details {
+      list-style: none;
+      padding: 0;
+    }
+
+    .contact-details li {
+      padding: 0.5rem 0;
+      color: var(--text-dark);
+      font-weight: 500;
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+
+    .contact-details li i {
+      color: var(--accent-color);
+      width: 20px;
+    }
+
+    /* Contact Form */
+    .contact-form {
+      background: var(--white);
+      border-radius: 20px;
+      padding: 3rem;
+      box-shadow: 0 20px 60px rgba(139, 69, 19, 0.1);
+      border: 1px solid rgba(139, 69, 19, 0.1);
+    }
+
+    .form-label {
+      font-weight: 600;
+      color: var(--primary-color);
+      margin-bottom: 0.5rem;
+    }
+
+    .form-control {
+      border: 2px solid rgba(139, 69, 19, 0.1);
+      border-radius: 12px;
+      padding: 0.875rem 1.25rem;
+      font-size: 1rem;
+      transition: all 0.4s ease;
+      background: rgba(245, 245, 220, 0.3);
+    }
+
+    .form-control:focus {
+      border-color: var(--gold);
+      box-shadow: 0 0 20px rgba(218, 165, 32, 0.2);
+      background: var(--white);
+      transform: scale(1.02);
+    }
+
+    .form-control::placeholder {
+      color: var(--text-light);
+      opacity: 0.7;
+    }
+
+    .form-select {
+      border: 2px solid rgba(139, 69, 19, 0.1);
+      border-radius: 12px;
+      padding: 0.875rem 1.25rem;
+      background: rgba(245, 245, 220, 0.3);
+      transition: all 0.4s ease;
+    }
+
+    .form-select:focus {
+      border-color: var(--gold);
+      box-shadow: 0 0 20px rgba(218, 165, 32, 0.2);
+    }
+
+    .submit-btn {
+      background: linear-gradient(45deg, var(--primary-color), var(--accent-color));
+      color: var(--white);
+      border: none;
+      padding: 1rem 3rem;
+      border-radius: 50px;
+      font-size: 1.1rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      transition: all 0.4s cubic-bezier(0.25, 0.8, 0.25, 1);
+      box-shadow: 0 10px 30px rgba(139, 69, 19, 0.3);
+      position: relative;
+      overflow: hidden;
+      width: 100%;
+    }
+
+    .submit-btn::before {
+      content: '';
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      width: 0;
+      height: 0;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.2);
+      transition: all 0.6s ease;
+      transform: translate(-50%, -50%);
+    }
+
+    .submit-btn:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 15px 40px rgba(139, 69, 19, 0.4);
+    }
+
+    .submit-btn:hover::before {
+      width: 300px;
+      height: 300px;
+    }
+
+    /* Map Section */
+    .map-section {
+      padding: 0;
+      background: var(--white);
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: 0 20px 60px rgba(139, 69, 19, 0.1);
+      border: 1px solid rgba(139, 69, 19, 0.1);
+      height: 500px;
+      position: relative;
+    }
+
+    .map-overlay {
+      position: absolute;
+      bottom: 2rem;
+      left: 2rem;
+      right: 2rem;
+      background: rgba(255, 255, 255, 0.95);
+      backdrop-filter: blur(20px);
+      padding: 1.5rem;
+      border-radius: 15px;
+      border: 1px solid rgba(139, 69, 19, 0.1);
+      z-index: 100;
+    }
+
+    .showroom-info h4 {
+      font-family: 'Playfair Display', serif;
+      color: var(--primary-color);
+      margin-bottom: 1rem;
+    }
+
+    .showroom-details {
+      display: flex;
+      gap: 2rem;
+      flex-wrap: wrap;
+    }
+
+    .showroom-detail {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      color: var(--text-dark);
+    }
+
+    .showroom-detail i {
+      color: var(--accent-color);
+    }
+
+    /* Office Hours */
+    .hours-table {
+      background: var(--white);
+      border-radius: 15px;
+      overflow: hidden;
+      box-shadow: 0 10px 30px rgba(139, 69, 19, 0.1);
+    }
+
+    .hours-table .table {
+      margin: 0;
+    }
+
+    .hours-table .table thead th {
+      background: linear-gradient(45deg, var(--primary-color), var(--accent-color));
+      color: var(--white);
+      border: none;
+      padding: 1rem;
+      font-weight: 600;
+    }
+
+    .hours-table .table tbody td {
+      padding: 0.875rem 1rem;
+      border-color: rgba(139, 69, 19, 0.1);
+      color: var(--text-dark);
+    }
+
+    .hours-table .table tbody tr:hover {
+      background: rgba(139, 69, 19, 0.05);
+    }
+
+    .today {
+      background: rgba(218, 165, 32, 0.1);
+      font-weight: 600;
+    }
+
+    /* Animations */
+    @keyframes slideInUp {
+      from {
+        opacity: 0;
+        transform: translateY(50px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes shimmer {
+      from { opacity: 0.3; }
+      to { opacity: 0.7; }
+    }
+
+    @keyframes fadeInUp {
+      from {
+        opacity: 0;
+        transform: translateY(30px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    /* Responsive */
+    @media (max-width: 992px) {
+      .page-header-content h1 {
+        font-size: 2.5rem;
+      }
+      
+      .contact-form {
+        padding: 2rem;
+        margin-top: 2rem;
+      }
+      
+      .showroom-details {
+        flex-direction: column;
+        gap: 1rem;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .page-header {
+        height: 50vh;
+      }
+      
+      .page-header-content h1 {
+        font-size: 2rem;
+      }
+      
+      .contact-card {
+        padding: 2rem;
+        margin-bottom: 2rem;
+      }
+      
+      .contact-form {
+        padding: 1.5rem;
+      }
+      
+      .map-overlay {
+        position: relative;
+        bottom: auto;
+        left: auto;
+        right: auto;
+        margin: 1rem;
+      }
+      
+      .section-title {
+        font-size: 2rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+
+
+
+
+<nav class="navbar navbar-expand-lg custom-navbar">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="index.html">
+      <i class="fas fa-couch me-2"></i>LuxeFurniture
+    </a>
+    
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent" aria-controls="navbarContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    
+    <div class="collapse navbar-collapse" id="navbarContent">
+  <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+    <li class="nav-item">
+      <a class="nav-link active" href="index.html">Home</a>
+    </li>
+    <li class="nav-item">
+      <a class="nav-link" href="#collection">Collections</a>
+    </li>
+    <li class="nav-item dropdown">
+      <a class="nav-link dropdown-toggle" href="#" id="productsDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+        Categories
+      </a>
+      <ul class="dropdown-menu" aria-labelledby="productsDropdown">
+        <li><a class="dropdown-item" href="chair.html"><i class=""></i>CHAIR</a></li>
+        <li><a class="dropdown-item" href="sofa.html"><i class=""></i>SOFA</a></li>
+        <li><a class="dropdown-item" href="divider.html"><i class=""></i>DIVIDER</a></li>
+        <li><a class="dropdown-item" href="table.html"><i class=""></i>TABLE</a></li>
+      </ul>
+    </li>
+    <li class="nav-item">
+      <a class="nav-link" href="about.html">About</a>
+    </li>
+    <li class="nav-item">
+      <a class="nav-link" href="contact.html">Contact</a>
+    </li>
+  </ul>
+</div>
+
+  </div>
+</nav>
+
+
+
+
+
+<!-- Page Header -->
+<section class="page-header">
+  <div class="page-header-content">
+    <h1>Contact Us</h1>
+    <p>Get in touch with our furniture experts</p>
+  </div>
+</section>
+
+<!-- Breadcrumb Navigation -->
+<nav class="breadcrumb-nav">
+  <div class="container">
+    <nav aria-label="breadcrumb">
+      <ol class="breadcrumb">
+        <li class="breadcrumb-item"><a href="#">Home</a></li>
+        <li class="breadcrumb-item active" aria-current="page">Contact</li>
+      </ol>
+    </nav>
+  </div>
+</nav>
+
+<!-- Contact Section -->
+<section class="contact-section">
+  <div class="container">
+    <h2 class="section-title">Get In Touch</h2><br>
+    <p class="section-subtitle">We're here to help you create the perfect living space. Reach out to our team for personalized assistance with your furniture needs.</p>
+    
+    <div class="row g-4 mb-5">
+      <!-- Contact Information Cards -->
+      <div class="col-lg-4 col-md-6">
+        <div class="contact-card">
+          <div class="contact-icon">
+            <i class="fas fa-phone"></i>
+          </div>
+          <h3>Call Us</h3>
+          <p>Speak directly with our furniture consultants for immediate assistance</p>
+          <ul class="contact-details">
+            <li><i class="fas fa-phone-alt"></i> +92 21 1234 5678</li>
+            <li><i class="fas fa-mobile-alt"></i> +92 300 123 4567</li>
+            <li><i class="fas fa-fax"></i> +92 21 8765 4321</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="col-lg-4 col-md-6">
+        <div class="contact-card">
+          <div class="contact-icon">
+            <i class="fas fa-envelope"></i>
+          </div>
+          <h3>Email Us</h3>
+          <p>Send us your inquiries and we'll respond within 24 hours</p>
+          <ul class="contact-details">
+            <li><i class="fas fa-envelope"></i> info@luxefurniture.com</li>
+            <li><i class="fas fa-headset"></i> support@luxefurniture.com</li>
+            <li><i class="fas fa-shopping-cart"></i> sales@luxefurniture.com</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="col-lg-4 col-md-6">
+        <div class="contact-card">
+          <div class="contact-icon">
+            <i class="fas fa-map-marker-alt"></i>
+          </div>
+          <h3>Visit Our Showroom</h3>
+          <p>Experience our furniture collection in person at our premium showroom</p>
+          <ul class="contact-details">
+            <li><i class="fas fa-map-marker-alt"></i> Clifton Block 5, Karachi</li>
+            <li><i class="fas fa-building"></i> Pakistan</li>
+            <li><i class="fas fa-car"></i> Free Parking Available</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="row g-5">
+      <!-- Contact Form -->
+      <div class="col-lg-8">
+        <div class="contact-form">
+          <h3 class="mb-4" style="font-family: 'Playfair Display', serif; color: var(--primary-color);">Send Us A Message</h3>
+          <form>
+            <div class="row g-3 mb-3">
+              <div class="col-md-6">
+                <label for="firstName" class="form-label">First Name *</label>
+                <input type="text" class="form-control" id="firstName" placeholder="John" required>
+              </div>
+              <div class="col-md-6">
+                <label for="lastName" class="form-label">Last Name *</label>
+                <input type="text" class="form-control" id="lastName" placeholder="Doe" required>
+              </div>
+            </div>
+
+            <div class="row g-3 mb-3">
+              <div class="col-md-6">
+                <label for="email" class="form-label">Email Address *</label>
+                <input type="email" class="form-control" id="email" placeholder="john.doe@example.com" required>
+              </div>
+              <div class="col-md-6">
+                <label for="phone" class="form-label">Phone Number</label>
+                <input type="tel" class="form-control" id="phone" placeholder="+92 300 123 4567">
+              </div>
+            </div>
+
+            <div class="mb-3">
+              <label for="subject" class="form-label">Subject *</label>
+              <select class="form-select" id="subject" required>
+                <option value="">Choose a subject</option>
+                <option value="general">General Inquiry</option>
+                <option value="product">Product Information</option>
+                <option value="quote">Request Quote</option>
+                <option value="delivery">Delivery & Installation</option>
+                <option value="warranty">Warranty & Support</option>
+                <option value="feedback">Feedback</option>
+              </select>
+            </div>
+
+            <div class="mb-4">
+              <label for="message" class="form-label">Message *</label>
+              <textarea class="form-control" id="message" rows="5" placeholder="Tell us about your furniture needs, room dimensions, style preferences, or any questions you have..." required></textarea>
+            </div>
+
+            <div class="mb-3 form-check">
+              <input type="checkbox" class="form-check-input" id="newsletter">
+              <label class="form-check-label" for="newsletter">
+                Subscribe to our newsletter for exclusive offers and design tips
+              </label>
+            </div>
+
+            <button type="submit" class="submit-btn">
+              <i class="fas fa-paper-plane me-2"></i>Send Message
+            </button>
+          </form>
+        </div>
+      </div>
+
+      <!-- Office Hours -->
+      <div class="col-lg-4">
+        <div class="hours-table">
+          <h4 class="p-3 mb-0" style="font-family: 'Playfair Display', serif; color: var(--primary-color); background: linear-gradient(45deg, var(--cream), var(--white));">Showroom Hours</h4>
+          <table class="table">
+            <thead>
+              <tr>
+                <th>Day</th>
+                <th>Hours</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr class="today">
+                <td><strong>Monday</strong></td>
+                <td>10:00 AM - 8:00 PM</td>
+              </tr>
+              <tr>
+                <td>Tuesday</td>
+                <td>10:00 AM - 8:00 PM</td>
+              </tr>
+              <tr>
+                <td>Wednesday</td>
+                <td>10:00 AM - 8:00 PM</td>
+              </tr>
+              <tr>
+                <td>Thursday</td>
+                <td>10:00 AM - 8:00 PM</td>
+              </tr>
+              <tr>
+                <td>Friday</td>
+                <td>2:00 PM - 8:00 PM</td>
+              </tr>
+              <tr>
+                <td>Saturday</td>
+                <td>10:00 AM - 9:00 PM</td>
+              </tr>
+              <tr>
+                <td>Sunday</td>
+                <td>11:00 AM - 7:00 PM</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- Quick Contact -->
+         <div id="needhelp">
+        <div class="contact-card mt-4">
+          <div class="contact-icon">
+            <i class="fas fa-headset"></i>
+          </div>
+          <h3>Need Immediate Help?</h3>
+          <p>Our customer service team is ready to assist you</p>
+          <button class="submit-btn" style="width: 100%; margin-top: 1rem;">
+            <i class="fas fa-phone me-2"></i>Call Now
+          </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Map and Showroom Location -->
+    <div class="row mt-5">
+      <div class="col-12">
+        <h3 class="text-center mb-4" style="font-family: 'Playfair Display', serif; color: var(--primary-color);">Visit Our Showroom</h3>
+        <div class="map-section">
+          <!-- Google Maps Embed Placeholder -->
+          <div style="width: 100%; height: 100%; background: linear-gradient(45deg, var(--secondary-color), var(--cream)); display: flex; align-items: center; justify-content: center; position: relative;">
+            <div style="text-align: center; color: var(--primary-color);">
+              <i class="fas fa-map-marked-alt" style="font-size: 4rem; margin-bottom: 1rem;"></i>
+              <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14474.72374623713!2d67.02870418715821!3d24.90886269999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3eb33f27a4b2fbcf%3A0x72096c3fcba5eb9e!2sNew%20Unique%20Furniture!5e0!3m2!1sen!2s!4v1756772278805!5m2!1sen!2s" width="1300" height="600" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+          </div>
+          
+          <!-- Map Overlay with Showroom Info -->
+          <div class="map-overlay">
+            <div class="showroom-info">
+              <h4><i class="fas fa-store me-2"></i>LuxeFurniture Showroom</h4>
+              <div class="showroom-details">
+                <div class="showroom-detail">
+                  <i class="fas fa-map-marker-alt"></i>
+                  <span>Shop #12, Clifton Block 5, Karachi</span>
+                </div>
+                <div class="showroom-detail">
+                  <i class="fas fa-phone"></i>
+                  <span>+92 21 1234 5678</span>
+                </div>
+                <div class="showroom-detail">
+                  <i class="fas fa-clock"></i>
+                  <span>Open Daily 10 AM - 8 PM</span>
+                </div>
+                <div class="showroom-detail">
+                  <i class="fas fa-car"></i>
+                  <span>Free Parking Available</span>
+                </div>
+              </div>
+              <div style="margin-top: 1rem;">
+                <button class="btn btn-outline-primary me-2">
+                  <i class="fas fa-directions me-1"></i>Get Directions
+                </button>
+                <button class="btn btn-outline-success">
+                  <i class="fas fa-calendar me-1"></i>Book Appointment
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Additional Services -->
+    <div class="row mt-5 g-4">
+      <div class="col-lg-3 col-md-6">
+        <div class="contact-card text-center">
+          <div class="contact-icon mx-auto">
+            <i class="fas fa-truck"></i>
+          </div>
+          <h4>Free Delivery</h4>
+          <p>Free delivery within Karachi on orders above Rs. 50,000</p>
+        </div>
+      </div>
+      
+      <div class="col-lg-3 col-md-6">
+        <div class="contact-card text-center">
+          <div class="contact-icon mx-auto">
+            <i class="fas fa-tools"></i>
+          </div>
+          <h4>Installation</h4>
+          <p>Professional furniture assembly and installation services</p>
+        </div>
+      </div>
+      
+      <div class="col-lg-3 col-md-6">
+        <div class="contact-card text-center">
+          <div class="contact-icon mx-auto">
+            <i class="fas fa-home"></i>
+          </div>
+          <h4>Home Consultation</h4>
+          <p>Interior design consultation at your home by appointment</p>
+        </div>
+      </div>
+      
+      <div class="col-lg-3 col-md-6">
+        <div class="contact-card text-center">
+          <div class="contact-icon mx-auto">
+            <i class="fas fa-shield-alt"></i>
+          </div>
+          <h4>Warranty</h4>
+          <p>Comprehensive warranty on all furniture pieces and services</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ Section -->
+<section style="padding: 3rem 0; background: var(--cream);">
+  <div class="container">
+    <h3 class="text-center mb-4" style="font-family: 'Playfair Display', serif; color: var(--primary-color);">Frequently Asked Questions</h3>
+    <div class="row">
+      <div class="col-lg-8 mx-auto">
+        <div class="accordion" id="faqAccordion">
+          <div class="accordion-item" style="border: none; margin-bottom: 1rem; border-radius: 15px; overflow: hidden; box-shadow: 0 5px 15px rgba(139, 69, 19, 0.1);">
+            <h5 class="accordion-header">
+              <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq1" style="background: var(--white); color: var(--primary-color); font-weight: 600;">
+                What are your delivery charges?
+              </button>
+            </h5>
+            <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+              <div class="accordion-body" style="background: var(--white); color: var(--text-dark);">
+                We offer free delivery within Karachi for orders above Rs. 50,000. For orders below this amount, delivery charges are Rs. 2,000-3,000 depending on the location and size of furniture.
+              </div>
+            </div>
+          </div>
+          
+          <div class="accordion-item" style="border: none; margin-bottom: 1rem; border-radius: 15px; overflow: hidden; box-shadow: 0 5px 15px rgba(139, 69, 19, 0.1);">
+            <h5 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2" style="background: var(--white); color: var(--primary-color); font-weight: 600;">
+                Do you offer custom furniture design?
+              </button>
+            </h5>
+            <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+              <div class="accordion-body" style="background: var(--white); color: var(--text-dark);">
+                Yes, we specialize in custom furniture design. Our team of skilled craftsmen can create bespoke pieces according to your specifications, room dimensions, and style preferences.
+              </div>
+            </div>
+          </div>
+          
+          <div class="accordion-item" style="border: none; margin-bottom: 1rem; border-radius: 15px; overflow: hidden; box-shadow: 0 5px 15px rgba(139, 69, 19, 0.1);">
+            <h5 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3" style="background: var(--white); color: var(--primary-color); font-weight: 600;">
+                What is your return policy?
+              </button>
+            </h5>
+            <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+              <div class="accordion-body" style="background: var(--white); color: var(--text-dark);">
+                We offer a 30-day return policy on all furniture items in original condition. Custom-made furniture is non-returnable unless there's a manufacturing defect.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+
+
+<footer class="footer-container">
+        <div class="footer-wave">
+            <svg data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" preserveAspectRatio="none">
+                <path d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V0H0V27.35A600.21,600.21,0,0,0,321.39,56.44Z" class="shape-fill"></path>
+            </svg>
+        </div>
+        
+        <div class="footer-content">
+            <div class="footer-column">
+                <div class="footer-logo">
+                    <div class="footer-logo-icon">
+                        <i class="fas fa-chair"></i>
+                    </div>
+                    <div class="footer-logo-text">LuxeFurniture</div>
+                </div>
+                <p class="footer-description">
+                    Crafting exceptional furniture. We create pieces that become part of your family's story, blending traditional craftsmanship with contemporary design.
+                </p>
+                <div class="social-links">
+                    <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-pinterest-p"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-column">
+                <h3 class="footer-heading">Quick Links</h3>
+                <ul class="footer-links">
+                    <li><a href="./index.html"><i class="fas fa-chevron-right"></i> Home</a></li>
+                    <li><a href="./Collecton.html"><i class="fas fa-chevron-right"></i> Collections</a></li>
+                    <li><a href="./Contact.html"><i class="fas fa-chevron-right"></i> Contact Us</a></li>
+                    <li><a href="./About.html"><i class="fas fa-chevron-right"></i> About Us</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-column">
+                <h3 class="footer-heading">Contact Info</h3>
+                <ul class="footer-contact-info">
+                    <li>
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>123 Furniture Lane, Design District<br></span>
+                    </li>
+                    <li>
+                        <i class="fas fa-phone"></i>
+                        <span>+92 334444888</span>
+                    </li>
+                    <li>
+                        <i class="fas fa-envelope"></i>
+                        <span>info@LuxeFurniture.com</span>
+                    </li>
+                    <li>
+                        <i class="fas fa-clock"></i>
+                        <span>Mon-Fri: 9AM - 6PM<br>Sat: 10AM - 4PM</span>
+                    </li>
+                </ul>
+            </div>
+            
+            <div class="footer-column">
+                <h3 class="footer-heading">Newsletter</h3>
+                <p>Subscribe to our newsletter for exclusive offers, new collections, and interior design tips.</p>
+                <form class="newsletter-form">
+                    <input type="email" class="newsletter-input" placeholder="Your Email Address" required>
+                    <button type="submit" class="newsletter-btn">Subscribe <i class="fas fa-paper-plane"></i></button>
+                </form>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <div class="footer-bottom-content">
+                <p class="copyright">© 2025 LuxeFurniture. All Rights Reserved. | <a href="#"></a> | <a href="#"></a></p>
+            </div>
+        </div>
+    </footer>
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+<script>
+  // Navbar scroll effect
+  window.addEventListener('scroll', function() {
+    const navbar = document.querySelector('.custom-navbar');
+    if (window.scrollY > 100) {
+      navbar.classList.add('navbar-scrolled');
+    } else {
+      navbar.classList.remove('navbar-scrolled');
+    }
+  });
+
+  // Form submission with animation
+  document.querySelector('.contact-form form').addEventListener('submit', function(e) {
+    e.preventDefault();
+    
+    const submitBtn = this.querySelector('.submit-btn');
+    const originalText = submitBtn.innerHTML;
+    
+    // Show loading state
+    submitBtn.innerHTML = '<i class="fas fa-spinner fa-spin me-2"></i>Sending...';
+    submitBtn.disabled = true;
+    
+    // Simulate form submission
+    setTimeout(() => {
+      submitBtn.innerHTML = '<i class="fas fa-check me-2"></i>Message Sent!';
+      submitBtn.style.background = 'linear-gradient(45deg, var(--success), #20c997)';
+      
+      // Reset form
+      this.reset();
+      
+      // Reset button after 3 seconds
+      setTimeout(() => {
+        submitBtn.innerHTML = originalText;
+        submitBtn.style.background = '';
+        submitBtn.disabled = false;
+      }, 3000);
+    }, 2000);
+  });
+
+  // Form field animations
+  document.querySelectorAll('.form-control, .form-select').forEach(field => {
+    field.addEventListener('focus', function() {
+      this.parentNode.style.transform = 'translateY(-2px)';
+    });
+    
+    field.addEventListener('blur', function() {
+      this.parentNode.style.transform = '';
+    });
+  });
+
+  // Contact card animation on scroll
+  const observerOptions = {
+    threshold: 0.1,
+    rootMargin: '0px 0px -50px 0px'
+  };
+
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.style.animation = 'fadeInUp 0.8s ease-out forwards';
+      }
+    });
+  }, observerOptions);
+
+  document.querySelectorAll('.contact-card').forEach(card => {
+    card.style.opacity = '0';
+    card.style.transform = 'translateY(30px)';
+    observer.observe(card);
+  });
+
+  // Phone number formatting
+  document.getElementById('phone').addEventListener('input', function(e) {
+    let value = e.target.value.replace(/\D/g, '');
+    if (value.startsWith('92')) {
+      value = '+' + value.replace(/(\d{2})(\d{3})(\d{3})(\d{4})/, '$1 $2 $3 $4');
+    } else if (value.startsWith('0')) {
+      value = '+92 ' + value.substring(1).replace(/(\d{3})(\d{3})(\d{4})/, '$1 $2 $3');
+    }
+    e.target.value = value;
+  });
+
+  // Quick contact buttons
+  document.querySelectorAll('button:contains("Call Now")').forEach(btn => {
+    btn.addEventListener('click', function() {
+      window.location.href = 'tel:+922112345678';
+    });
+  });
+
+  // Get directions button
+  document.querySelector('button:contains("Get Directions")').addEventListener('click', function() {
+    window.open('https://maps.google.com/?q=Clifton+Block+5,+Karachi,+Pakistan', '_blank');
+  });
+
+  // Book appointment button
+  document.querySelector('button:contains("Book Appointment")').addEventListener('click', function() {
+    document.getElementById('subject').value = 'appointment';
+    document.getElementById('message').value = 'I would like to book an appointment to visit your showroom.';
+    document.querySelector('.contact-form').scrollIntoView({ behavior: 'smooth' });
+  });
+
+  // Highlight current day in hours table
+  const days = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
+  const today = days[new Date().getDay()];
+  
+  document.querySelectorAll('.hours-table tbody tr').forEach(row => {
+    row.classList.remove('today');
+    if (row.querySelector('td').textContent.includes(today)) {
+      row.classList.add('today');
+    }
+  });
+
+
+
+
+
+
+
+
+   // Newsletter form animation
+        document.addEventListener('DOMContentLoaded', function() {
+            const newsletterForm = document.querySelector('.newsletter-form');
+            const newsletterBtn = document.querySelector('.newsletter-btn');
+            
+            newsletterForm.addEventListener('submit', function(e) {
+                e.preventDefault();
+                
+                // Simulate form submission
+                newsletterBtn.innerHTML = '<i class="fas fa-check"></i> Subscribed!';
+                newsletterBtn.style.background = '#28a745';
+                
+                setTimeout(() => {
+                    newsletterBtn.innerHTML = 'Subscribe <i class="fas fa-paper-plane"></i>';
+                    newsletterBtn.style.background = '';
+                    newsletterForm.reset();
+                }, 2000);
+            });
+            
+            // Animate elements on scroll
+            const footerColumns = document.querySelectorAll('.footer-column');
+            
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.style.animationPlayState = 'running';
+                    }
+                });
+            }, { threshold: 0.1 });
+            
+            footerColumns.forEach(column => {
+                observer.observe(column);
+            });
+        });
+</script>
+
+</body>
+</html>

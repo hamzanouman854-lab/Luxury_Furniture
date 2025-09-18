@@ -1,0 +1,1531 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chair Collection | Premium Furniture</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<style>
+    @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap');
+    
+    :root {
+      --primary-color: #8B4513;
+      --secondary-color: #D2B48C;
+      --accent-color: #CD853F;
+      --dark-brown: #654321;
+      --cream: #F5F5DC;
+      --white: #FFFFFF;
+      --text-dark: #2C1810;
+      --text-light: #6B4E3D;
+      --gold: #DAA520;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      line-height: 1.6;
+      color: var(--text-dark);
+      background-color: var(--cream);
+      overflow-x: hidden;
+    }
+
+
+
+    .footer-container {
+            background: linear-gradient(to bottom, var(--dark-brown), var(--primary-color));
+            color: var(--cream);
+            padding: 60px 0 0;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .footer-wave {
+            position: absolute;
+            top: -5px;
+            left: 0;
+            width: 100%;
+            overflow: hidden;
+            line-height: 0;
+        }
+
+        .footer-wave svg {
+            position: relative;
+            display: block;
+            width: calc(100% + 1.3px);
+            height: 55px;
+        }
+
+        .footer-wave .shape-fill {
+            fill: var(--cream);
+        }
+
+        .footer-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+        }
+
+        .footer-column {
+            padding: 20px;
+            opacity: 0;
+            transform: translateY(30px);
+            animation: fadeInUp 0.8s ease forwards;
+        }
+
+        .footer-column:nth-child(1) { animation-delay: 0.1s; }
+        .footer-column:nth-child(2) { animation-delay: 0.2s; }
+        .footer-column:nth-child(3) { animation-delay: 0.3s; }
+        .footer-column:nth-child(4) { animation-delay: 0.4s; }
+
+        .footer-logo {
+            display: flex;
+            align-items: center;
+            margin-bottom: 20px;
+        }
+
+        .footer-logo-icon {
+            font-size: 2.5rem;
+            color: var(--gold);
+            margin-right: 15px;
+        }
+
+        .footer-logo-text {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 2rem;
+            font-weight: 600;
+            color: var(--cream);
+        }
+
+        .footer-description {
+            font-size: 1rem;
+            margin-bottom: 25px;
+            color: var(--secondary-color);
+            line-height: 1.7;
+        }
+
+        .footer-heading {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 1.5rem;
+            font-weight: 600;
+            margin-bottom: 25px;
+            position: relative;
+            padding-bottom: 10px;
+            color: var(--cream);
+        }
+
+        .footer-heading::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 50px;
+            height: 2px;
+            background: var(--gold);
+            transition: width 0.5s ease;
+        }
+
+        .footer-column:hover .footer-heading::after {
+            width: 100px;
+        }
+
+        .footer-links {
+            list-style: none;
+        }
+
+        .footer-links li {
+            margin-bottom: 15px;
+        }
+
+        .footer-links a {
+            color: var(--secondary-color);
+            text-decoration: none;
+            font-size: 1rem;
+            display: flex;
+            align-items: center;
+            transition: all 0.3s ease;
+        }
+
+        .footer-links a i {
+            margin-right: 10px;
+            color: var(--gold);
+            font-size: 0.9rem;
+            transition: transform 0.3s ease;
+        }
+
+        .footer-links a:hover {
+            color: var(--cream);
+            transform: translateX(5px);
+        }
+
+        .footer-links a:hover i {
+            transform: translateX(3px);
+        }
+
+        .footer-contact-info {
+            list-style: none;
+        }
+
+        .footer-contact-info li {
+            margin-bottom: 20px;
+            display: flex;
+            align-items: flex-start;
+        }
+
+        .footer-contact-info i {
+            color: var(--gold);
+            font-size: 1.2rem;
+            margin-right: 15px;
+            margin-top: 3px;
+        }
+
+        .footer-contact-info span {
+            color: var(--secondary-color);
+            font-size: 1rem;
+            line-height: 1.6;
+        }
+
+        .footer-newsletter p {
+            color: var(--secondary-color);
+            margin-bottom: 20px;
+            font-size: 1rem;
+            line-height: 1.6;
+        }
+
+        .newsletter-form {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        .newsletter-input {
+            padding: 15px;
+            border: none;
+            border-radius: 5px;
+            background: rgba(255, 255, 255, 0.1);
+            color: var(--cream);
+            font-family: 'Inter', sans-serif;
+            transition: all 0.3s ease;
+        }
+
+        .newsletter-input:focus {
+            outline: none;
+            background: rgba(255, 255, 255, 0.15);
+            box-shadow: 0 0 0 2px var(--gold);
+        }
+
+        .newsletter-input::placeholder {
+            color: var(--secondary-color);
+        }
+
+        .newsletter-btn {
+            padding: 15px;
+            border: none;
+            border-radius: 5px;
+            background: var(--gold);
+            color: var(--text-dark);
+            font-family: 'Inter', sans-serif;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .newsletter-btn i {
+            margin-left: 8px;
+        }
+
+        .newsletter-btn:hover {
+            background: var(--accent-color);
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+        }
+
+        .social-links {
+            display: flex;
+            gap: 15px;
+            margin-top: 25px;
+        }
+
+        .social-link {
+            width: 45px;
+            height: 45px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.1);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--cream);
+            font-size: 1.2rem;
+            transition: all 0.3s ease;
+        }
+
+        .social-link:hover {
+            background: var(--gold);
+            color: var(--text-dark);
+            transform: translateY(-5px);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+        }
+
+        .footer-bottom {
+            background: var(--dark-brown);
+            padding: 25px 0;
+            margin-top: 60px;
+            text-align: center;
+            position: relative;
+        }
+
+        .footer-bottom::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80%;
+            height: 1px;
+            background: linear-gradient(to right, transparent, var(--gold), transparent);
+        }
+
+        .footer-bottom-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .payment-methods {
+            display: flex;
+            gap: 15px;
+            margin-bottom: 15px;
+        }
+
+        .payment-icon {
+            font-size: 1.8rem;
+            color: var(--secondary-color);
+            transition: all 0.3s ease;
+        }
+
+        .payment-icon:hover {
+            color: var(--gold);
+            transform: translateY(-3px);
+        }
+
+        .copyright {
+            color: var(--secondary-color);
+            font-size: 0.9rem;
+        }
+
+        .copyright a {
+            color: var(--gold);
+            text-decoration: none;
+            transition: all 0.3s ease;
+        }
+
+        .copyright a:hover {
+            text-decoration: underline;
+        }
+
+        /* Animations */
+        @keyframes fadeInUp {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* Responsive design */
+        @media (max-width: 992px) {
+            .footer-content {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 768px) {
+            .footer-content {
+                grid-template-columns: 1fr;
+                gap: 30px;
+            }
+            
+            .footer-column {
+                text-align: center;
+            }
+            
+            .footer-heading::after {
+                left: 50%;
+                transform: translateX(-50%);
+            }
+            
+            .footer-logo {
+                justify-content: center;
+            }
+            
+            .social-links {
+                justify-content: center;
+            }
+            
+            .footer-bottom-content {
+                flex-direction: column;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .footer-container {
+                padding: 40px 0 0;
+            }
+            
+            .footer-content {
+                padding: 0 15px;
+            }
+            
+            .footer-logo-text {
+                font-size: 1.8rem;
+            }
+            
+            .footer-heading {
+                font-size: 1.3rem;
+            }
+            
+            .newsletter-form {
+                flex-direction: column;
+            }
+        }
+
+
+    /* Navbar Styling */
+    .custom-navbar {
+      background: linear-gradient(135deg, rgba(255,255,255,0.95) 0%, rgba(245,245,220,0.95) 100%);
+      backdrop-filter: blur(20px);
+      border: none;
+      box-shadow: 0 8px 32px rgba(139, 69, 19, 0.1);
+      position: fixed;
+      top: 0;
+      width: 100%;
+      z-index: 1000;
+      transition: all 0.6s cubic-bezier(0.25, 0.8, 0.25, 1);
+      padding: 1rem 0;
+    }
+
+    .navbar-scrolled {
+      padding: 0.5rem 0;
+      background: linear-gradient(135deg, rgba(255,255,255,0.98) 0%, rgba(245,245,220,0.98) 100%);
+      box-shadow: 0 12px 40px rgba(139, 69, 19, 0.15);
+    }
+
+    .navbar-brand {
+      font-family: 'Playfair Display', serif;
+      font-weight: 700;
+      font-size: 2rem;
+      color: var(--primary-color) !important;
+      text-decoration: none;
+      position: relative;
+      transition: all 0.4s ease;
+    }
+
+    .navbar-brand:hover {
+      transform: translateY(-2px);
+      color: var(--dark-brown) !important;
+    }
+
+    .navbar-brand::after {
+      content: '';
+      position: absolute;
+      bottom: -5px;
+      left: 0;
+      width: 0;
+      height: 3px;
+      background: linear-gradient(45deg, var(--gold), var(--accent-color));
+      transition: width 0.4s ease;
+    }
+
+    .navbar-brand:hover::after {
+      width: 100%;
+    }
+
+    .navbar-nav .nav-item {
+      margin: 0 0.5rem;
+      position: relative;
+    }
+
+    
+
+    .navbar-nav .nav-link {
+      font-weight: 500;
+      color: var(--text-dark) !important;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      padding: 0.75rem 1.25rem !important;
+      border-radius: 25px;
+      transition: all 0.4s cubic-bezier(0.25, 0.8, 0.25, 1);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .navbar-nav .nav-link::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: -100%;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(45deg, var(--primary-color), var(--accent-color));
+      transition: left 0.4s ease;
+      z-index: -1;
+    }
+
+    .navbar-nav .nav-link:hover {
+      color: var(--white) !important;
+      transform: translateY(-3px);
+      box-shadow: 0 8px 25px rgba(139, 69, 19, 0.3);
+    }
+
+    .navbar-nav .nav-link:hover::before {
+      left: 0;
+    }
+
+    .navbar-nav .nav-link.active {
+      background: linear-gradient(45deg, var(--primary-color), var(--accent-color));
+      color: var(--white) !important;
+      box-shadow: 0 6px 20px rgba(139, 69, 19, 0.25);
+    }
+
+    .dropdown-menu {
+      background: var(--white);
+      border: none;
+      border-radius: 15px;
+      box-shadow: 0 20px 60px rgba(139, 69, 19, 0.15);
+      margin-top: 1rem;
+      padding: 1rem 0;
+      opacity: 0;
+      transform: translateY(-20px) scale(0.95);
+      transition: all 0.4s cubic-bezier(0.25, 0.8, 0.25, 1);
+      backdrop-filter: blur(20px);
+    }
+
+    .dropdown-menu.show {
+      opacity: 1;
+      transform: translateY(0) scale(1);
+    }
+
+    .dropdown-item {
+      padding: 0.75rem 1.5rem;
+      font-weight: 500;
+      color: var(--text-dark);
+      transition: all 0.3s ease;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .dropdown-item::before {
+      content: '';
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 4px;
+      height: 100%;
+      background: var(--gold);
+      transform: scaleY(0);
+      transition: transform 0.3s ease;
+    }
+
+    .dropdown-item:hover {
+      background: linear-gradient(45deg, var(--secondary-color), var(--cream));
+      color: var(--primary-color);
+      padding-left: 2rem;
+    }
+
+    .dropdown-item:hover::before {
+      transform: scaleY(1);
+    }
+
+    .navbar-toggler {
+      border: none;
+      padding: 0.5rem;
+      border-radius: 8px;
+      background: var(--secondary-color);
+      transition: all 0.3s ease;
+    }
+
+    .navbar-toggler:hover {
+      background: var(--accent-color);
+      transform: rotate(90deg);
+    }
+
+    .navbar-toggler-icon {
+      background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba%2844, 24, 16, 1%29' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='m4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+    }
+
+    /* Banner Section */
+    .banner-section {
+      position: relative;
+      height: 700px;
+      overflow: hidden;
+      margin-bottom: 3rem;
+    }
+    
+    .banner-image {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      filter: brightness(0.85);
+    }
+    
+    .banner-content {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      text-align: center;
+      color: var(--white);
+      width: 80%;
+      z-index: 2;
+    }
+    
+    .banner-title {
+      font-family: 'Playfair Display', serif;
+      font-size: 4rem;
+      font-weight: 700;
+      margin-bottom: 1rem;
+      text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.6);
+    }
+    
+    .banner-subtitle {
+      font-size: 1.5rem;
+      margin-bottom: 2rem;
+      text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.6);
+    }
+    
+    .banner-cta {
+      background: linear-gradient(45deg, var(--primary-color), var(--accent-color));
+      color: var(--white);
+      border: none;
+      padding: 1rem 2.5rem;
+      border-radius: 30px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      transition: all 0.3s ease;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    }
+    
+    .banner-cta:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+    }
+
+    /* Products Section */
+    .products-section {
+      padding: 5rem 2rem;
+      background: linear-gradient(135deg, var(--cream) 0%, var(--white) 100%);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .products-section::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: -50%;
+      width: 200%;
+      height: 100%;
+      background: radial-gradient(circle at 30% 50%, rgba(139, 69, 19, 0.05) 0%, transparent 50%);
+      animation: float 15s ease-in-out infinite;
+    }
+
+    .section-title {
+      font-family: 'Playfair Display', serif;
+      font-size: 3rem;
+      font-weight: 700;
+      color: var(--primary-color);
+      text-align: center;
+      margin-bottom: 1rem;
+      position: relative;
+    }
+
+    .section-title::after {
+      content: '';
+      position: absolute;
+      bottom: -15px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 80px;
+      height: 4px;
+      background: linear-gradient(45deg, var(--gold), var(--accent-color));
+      border-radius: 2px;
+    }
+
+    .section-subtitle {
+      font-size: 1.2rem;
+      color: var(--text-light);
+      text-align: center;
+      margin-bottom: 4rem;
+      max-width: 600px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .product-card {
+      background: var(--white);
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: 0 10px 40px rgba(139, 69, 19, 0.1);
+      transition: all 0.5s cubic-bezier(0.25, 0.8, 0.25, 1);
+      position: relative;
+      height: 100%;
+      border: 1px solid rgba(139, 69, 19, 0.1);
+      animation: fadeInUp 0.8s ease-out forwards;
+      opacity: 0;
+      transform: translateY(50px);
+    }
+
+    .product-card:nth-child(1) { animation-delay: 0.1s; }
+    .product-card:nth-child(2) { animation-delay: 0.2s; }
+    .product-card:nth-child(3) { animation-delay: 0.3s; }
+    .product-card:nth-child(4) { animation-delay: 0.4s; }
+    .product-card:nth-child(5) { animation-delay: 0.5s; }
+    .product-card:nth-child(6) { animation-delay: 0.6s; }
+
+    .product-card::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: linear-gradient(135deg, transparent 0%, rgba(218, 165, 32, 0.05) 100%);
+      opacity: 0;
+      transition: opacity 0.4s ease;
+      z-index: 1;
+    }
+
+    .product-card:hover {
+      transform: translateY(-15px) scale(1.02);
+      box-shadow: 0 25px 60px rgba(139, 69, 19, 0.2);
+    }
+
+    .product-card:hover::before {
+      opacity: 1;
+    }
+
+    .product-image {
+      position: relative;
+      height: 280px;
+      overflow: hidden;
+      background: linear-gradient(45deg, var(--secondary-color), var(--cream));
+    }
+
+    .product-image img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: all 0.6s cubic-bezier(0.25, 0.8, 0.25, 1);
+    }
+
+    .product-card:hover .product-image img {
+      transform: scale(1.1) rotate(2deg);
+    }
+
+    .product-badge {
+      position: absolute;
+      top: 15px;
+      left: 15px;
+      background: linear-gradient(45deg, var(--gold), var(--accent-color));
+      color: var(--white);
+      padding: 0.5rem 1rem;
+      border-radius: 20px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      z-index: 2;
+      box-shadow: 0 4px 15px rgba(218, 165, 32, 0.3);
+    }
+
+    .product-overlay {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      background: linear-gradient(transparent, rgba(0, 0, 0, 0.7));
+      padding: 2rem 1.5rem 1.5rem;
+      transform: translateY(100%);
+      transition: transform 0.4s cubic-bezier(0.25, 0.8, 0.25, 1);
+      z-index: 2;
+    }
+
+    .product-card:hover .product-overlay {
+      transform: translateY(0);
+    }
+
+    .quick-view-btn {
+      background: var(--white);
+      color: var(--primary-color);
+      border: none;
+      padding: 0.75rem 1.5rem;
+      border-radius: 25px;
+      font-weight: 600;
+      transition: all 0.3s ease;
+      width: 100%;
+    }
+
+    .quick-view-btn:hover {
+      background: var(--gold);
+      color: var(--white);
+      transform: translateY(-2px);
+    }
+
+    .product-content {
+      padding: 2rem 1.5rem;
+      position: relative;
+      z-index: 2;
+    }
+
+    .product-category {
+      font-size: 0.9rem;
+      color: var(--accent-color);
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      margin-bottom: 0.5rem;
+    }
+
+    .product-title {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.4rem;
+      font-weight: 600;
+      color: var(--primary-color);
+      margin-bottom: 0.75rem;
+      line-height: 1.3;
+    }
+
+    .product-description {
+      color: var(--text-light);
+      font-size: 0.95rem;
+      line-height: 1.6;
+      margin-bottom: 1.5rem;
+    }
+
+    .product-price {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .current-price {
+      font-size: 1.5rem;
+      font-weight: 700;
+      color: var(--primary-color);
+    }
+
+    .original-price {
+      font-size: 1.1rem;
+      color: var(--text-light);
+      text-decoration: line-through;
+    }
+
+    .discount {
+      background: linear-gradient(45deg, #ff6b6b, #ff5252);
+      color: var(--white);
+      padding: 0.25rem 0.75rem;
+      border-radius: 15px;
+      font-size: 0.8rem;
+      font-weight: 600;
+    }
+
+    .product-rating {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .stars {
+      color: var(--gold);
+    }
+
+    .rating-text {
+      font-size: 0.9rem;
+      color: var(--text-light);
+    }
+
+    .product-actions {
+      display: flex;
+      gap: 1rem;
+    }
+
+    .add-to-cart-btn {
+      flex: 1;
+      background: linear-gradient(45deg, var(--primary-color), var(--accent-color));
+      color: var(--white);
+      border: none;
+      padding: 0.875rem 1.5rem;
+      border-radius: 12px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      transition: all 0.4s cubic-bezier(0.25, 0.8, 0.25, 1);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .add-to-cart-btn::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: -100%;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(45deg, var(--gold), var(--accent-color));
+      transition: left 0.4s ease;
+      z-index: -1;
+    }
+
+    .add-to-cart-btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 25px rgba(139, 69, 19, 0.3);
+    }
+
+    .add-to-cart-btn:hover::before {
+      left: 0;
+    }
+
+    .wishlist-btn {
+      width: 50px;
+      height: 50px;
+      background: rgba(139, 69, 19, 0.1);
+      color: var(--primary-color);
+      border: none;
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: all 0.3s ease;
+    }
+
+    .wishlist-btn:hover {
+      background: var(--primary-color);
+      color: var(--white);
+      transform: translateY(-2px) scale(1.1);
+    }
+
+    /* Animations */
+    @keyframes fadeInUp {
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+    
+    @keyframes float {
+      0%, 100% {
+        transform: translateX(0);
+      }
+      50% {
+        transform: translateX(-20px);
+      }
+    }
+
+    /* Responsive */
+    @media (max-width: 992px) {
+      .banner-title {
+        font-size: 3rem;
+      }
+      
+      .banner-subtitle {
+        font-size: 1.2rem;
+      }
+      
+      .section-title {
+        font-size: 2.5rem;
+      }
+
+      .product-image {
+        height: 250px;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .banner-section {
+        height: 400px;
+      }
+      
+      .banner-title {
+        font-size: 2.5rem;
+      }
+      
+      .banner-subtitle {
+        font-size: 1.1rem;
+      }
+      
+      .banner-cta {
+        padding: 0.8rem 2rem;
+        font-size: 1rem;
+      }
+
+      .section-title {
+        font-size: 2rem;
+      }
+
+      .products-section {
+        padding: 3rem 0;
+      }
+
+      .product-actions {
+        flex-direction: column;
+      }
+
+      .wishlist-btn {
+        width: 100%;
+        height: 50px;
+      }
+    }
+    
+    @media (max-width: 576px) {
+      .banner-section {
+        height: 300px;
+      }
+      
+      .banner-title {
+        font-size: 2rem;
+      }
+      
+      .banner-subtitle {
+        font-size: 1rem;
+        margin-bottom: 1.5rem;
+      }
+    }
+</style>
+<body>
+
+
+
+  <nav class="navbar navbar-expand-lg custom-navbar">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="index.html">
+      <i class="fas fa-couch me-2"></i>LuxeFurniture
+    </a>
+    
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent" aria-controls="navbarContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    
+    <div class="collapse navbar-collapse" id="navbarContent">
+  <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+    <li class="nav-item">
+      <a class="nav-link active" href="index.html">Home</a>
+    </li>
+    <li class="nav-item">
+      <a class="nav-link" href="#collection">Collections</a>
+    </li>
+    <li class="nav-item dropdown">
+      <a class="nav-link dropdown-toggle" href="#" id="productsDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+        Categories
+      </a>
+      <ul class="dropdown-menu" aria-labelledby="productsDropdown">
+        <li><a class="dropdown-item" href="chair.html"><i class=""></i>CHAIR</a></li>
+        <li><a class="dropdown-item" href="sofa.html"><i class=""></i>SOFA</a></li>
+        <li><a class="dropdown-item" href="divider.html"><i class=""></i>DIVIDER</a></li>
+        <li><a class="dropdown-item" href="table.html"><i class=""></i>TABLE</a></li>
+      </ul>
+    </li>
+    <li class="nav-item">
+      <a class="nav-link" href="about.html">About</a>
+    </li>
+    <li class="nav-item">
+      <a class="nav-link" href="contact.html">Contact</a>
+    </li>
+  </ul>
+</div>
+
+  </div>
+</nav>
+
+
+
+
+
+    <!-- Banner Section -->
+    <section class="banner-section">
+        <img src="https://images.unsplash.com/photo-1581539250439-c96689b516dd?ixlib=rb-4.0.3&auto=format&fit=crop&w=1600&q=80" alt="Chair Collection Banner" class="banner-image">
+        <div class="banner-content">
+            <h1 class="banner-title">Elegant Chair Collection</h1>
+            <p class="banner-subtitle">Discover comfort and style with our premium selection of chairs</p>
+            <button class="banner-cta">Shop Now</button>
+        </div>
+    </section>
+
+    <!-- Featured Products Section -->
+    <section class="products-section">
+        <div class="container">
+            <h2 class="section-title">CHAIRS Collection</h2>
+            <p class="section-subtitle">Discover our handpicked selection of premium chairs that combine elegance, comfort, and exceptional craftsmanship</p>
+            
+            <div class="row g-4">
+                <!-- Chair 1 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="product-card">
+                        <div class="product-image">
+                            <span class="product-badge">Bestseller</span>
+                            <img src="https://images.unsplash.com/photo-1503602642458-232111445657?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Modern Armchair">
+                            <div class="product-overlay">
+                                <button class="quick-view-btn">
+                                    <i class="fas fa-eye me-2"></i>Quick View
+                                </button>
+                            </div>
+                        </div>
+                        <div class="product-content">
+                            <div class="product-category">Living Room</div>
+                            <h3 class="product-title">Premium Leather Armchair</h3>
+                            <p class="product-description">Luxurious armchair crafted from genuine Italian leather with solid oak frame</p>
+                            <div class="product-rating">
+                                <div class="stars">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                                <span class="rating-text">(124 reviews)</span>
+                            </div>
+                            <div class="product-price">
+                                <span class="current-price">$899</span>
+                                <span class="original-price">$1,199</span>
+                                <span class="discount">25% OFF</span>
+                            </div>
+                            <div class="product-actions">
+                                <button class="add-to-cart-btn">
+                                    <i class="fas fa-shopping-cart me-2"></i>Add to Cart
+                                </button>
+                                <button class="wishlist-btn">
+                                    <i class="far fa-heart"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Chair 2 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="product-card">
+                        <div class="product-image">
+                            <span class="product-badge">New Arrival</span>
+                            <img src="https://images.unsplash.com/photo-1598300042247-d088f8ab3a91?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Dining Chair">
+                            <div class="product-overlay">
+                                <button class="quick-view-btn">
+                                    <i class="fas fa-eye me-2"></i>Quick View
+                                </button>
+                            </div>
+                        </div>
+                        <div class="product-content">
+                            <div class="product-category">Dining Room</div>
+                            <h3 class="product-title">Elegant Dining Chair</h3>
+                            <p class="product-description">Set of 4 upholstered dining chairs with curved backrest and tapered legs</p>
+                            <div class="product-rating">
+                                <div class="stars">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star-half-alt"></i>
+                                </div>
+                                <span class="rating-text">(89 reviews)</span>
+                            </div>
+                            <div class="product-price">
+                                <span class="current-price">$699</span>
+                                <span class="original-price">$899</span>
+                                <span class="discount">22% OFF</span>
+                            </div>
+                            <div class="product-actions">
+                                <button class="add-to-cart-btn">
+                                    <i class="fas fa-shopping-cart me-2"></i>Add to Cart
+                                </button>
+                                <button class="wishlist-btn">
+                                    <i class="far fa-heart"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Chair 3 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="product-card">
+                        <div class="product-image">
+                            <span class="product-badge">Limited Edition</span>
+                            <img src="https://images.unsplash.com/photo-1598301257982-0cf01499abb2?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Accent Chair">
+                            <div class="product-overlay">
+                                <button class="quick-view-btn">
+                                    <i class="fas fa-eye me-2"></i>Quick View
+                                </button>
+                            </div>
+                        </div>
+                        <div class="product-content">
+                            <div class="product-category">Living Room</div>
+                            <h3 class="product-title">Velvet Accent Chair</h3>
+                            <p class="product-description">Plush velvet accent chair with gold metal legs and comfortable cushioning</p>
+                            <div class="product-rating">
+                                <div class="stars">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                                <span class="rating-text">(67 reviews)</span>
+                            </div>
+                            <div class="product-price">
+                                <span class="current-price">$599</span>
+                                <span class="original-price">$799</span>
+                                <span class="discount">25% OFF</span>
+                            </div>
+                            <div class="product-actions">
+                                <button class="add-to-cart-btn">
+                                    <i class="fas fa-shopping-cart me-2"></i>Add to Cart
+                                </button>
+                                <button class="wishlist-btn">
+                                    <i class="far fa-heart"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Chair 4 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1549497538-303791108f95?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Office Chair">
+                            <div class="product-overlay">
+                                <button class="quick-view-btn">
+                                    <i class="fas fa-eye me-2"></i>Quick View
+                                </button>
+                            </div>
+                        </div>
+                        <div class="product-content">
+                            <div class="product-category">Office</div>
+                            <h3 class="product-title">Executive Leather Chair</h3>
+                            <p class="product-description">Ergonomic executive chair with premium leather upholstery and adjustable features</p>
+                            <div class="product-rating">
+                                <div class="stars">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="far fa-star"></i>
+                                </div>
+                                <span class="rating-text">(156 reviews)</span>
+                            </div>
+                            <div class="product-price">
+                                <span class="current-price">$899</span>
+                            </div>
+                            <div class="product-actions">
+                                <button class="add-to-cart-btn">
+                                    <i class="fas fa-shopping-cart me-2"></i>Add to Cart
+                                </button>
+                                <button class="wishlist-btn">
+                                    <i class="far fa-heart"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Chair 5 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="product-card">
+                        <div class="product-image">
+                            <span class="product-badge">Hot Deal</span>
+                            <img src="https://images.unsplash.com/photo-1592078615290-033ee584e267?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Rocking Chair">
+                            <div class="product-overlay">
+                                <button class="quick-view-btn">
+                                    <i class="fas fa-eye me-2"></i>Quick View
+                                </button>
+                            </div>
+                        </div>
+                        <div class="product-content">
+                            <div class="product-category">Living Room</div>
+                            <h3 class="product-title">Classic Rocking Chair</h3>
+                            <p class="product-description">Handcrafted wooden rocking chair with curved back and comfortable cushion</p>
+                            <div class="product-rating">
+                                <div class="stars">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star-half-alt"></i>
+                                </div>
+                                <span class="rating-text">(203 reviews)</span>
+                            </div>
+                            <div class="product-price">
+                                <span class="current-price">$499</span>
+                                <span class="original-price">$699</span>
+                                <span class="discount">29% OFF</span>
+                            </div>
+                            <div class="product-actions">
+                                <button class="add-to-cart-btn">
+                                    <i class="fas fa-shopping-cart me-2"></i>Add to Cart
+                                </button>
+                                <button class="wishlist-btn">
+                                    <i class="far fa-heart"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Chair 6 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1598301257992-20cf7c8bbae2?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Side Chair">
+                            <div class="product-overlay">
+                                <button class="quick-view-btn">
+                                    <i class="fas fa-eye me-2"></i>Quick View
+                                </button>
+                            </div>
+                        </div>
+                        <div class="product-content">
+                            <div class="product-category">Living Room</div>
+                            <h3 class="product-title">Modern Side Chair</h3>
+                            <p class="product-description">Minimalist side chair with sleek design and comfortable padded seat</p>
+                            <div class="product-rating">
+                                <div class="stars">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="far fa-star"></i>
+                                </div>
+                                <span class="rating-text">(78 reviews)</span>
+                            </div>
+                            <div class="product-price">
+                                <span class="current-price">$299</span>
+                                <span class="original-price">$399</span>
+                                <span class="discount">25% OFF</span>
+                            </div>
+                            <div class="product-actions">
+                                <button class="add-to-cart-btn">
+                                    <i class="fas fa-shopping-cart me-2"></i>Add to Cart
+                                </button>
+                                <button class="wishlist-btn">
+                                    <i class="far fa-heart"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+
+
+
+
+    <footer class="footer-container">
+        <div class="footer-wave">
+            <svg data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" preserveAspectRatio="none">
+                <path d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V0H0V27.35A600.21,600.21,0,0,0,321.39,56.44Z" class="shape-fill"></path>
+            </svg>
+        </div>
+        
+        <div class="footer-content">
+            <div class="footer-column">
+                <div class="footer-logo">
+                    <div class="footer-logo-icon">
+                        <i class="fas fa-chair"></i>
+                    </div>
+                    <div class="footer-logo-text">LuxeFurniture</div>
+                </div>
+                <p class="footer-description">
+                    Crafting exceptional furniture. We create pieces that become part of your family's story, blending traditional craftsmanship with contemporary design.
+                </p>
+                <div class="social-links">
+                    <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-pinterest-p"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-column">
+                <h3 class="footer-heading">Quick Links</h3>
+                <ul class="footer-links">
+                    <li><a href="./index.html"><i class="fas fa-chevron-right"></i> Home</a></li>
+                    <li><a href="./Collecton.html"><i class="fas fa-chevron-right"></i> Collections</a></li>
+                    <li><a href="./Contact.html"><i class="fas fa-chevron-right"></i> Contact Us</a></li>
+                    <li><a href="./About.html"><i class="fas fa-chevron-right"></i> About Us</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-column">
+                <h3 class="footer-heading">Contact Info</h3>
+                <ul class="footer-contact-info">
+                    <li>
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>123 Furniture Lane, Design District<br></span>
+                    </li>
+                    <li>
+                        <i class="fas fa-phone"></i>
+                        <span>+92 334444888</span>
+                    </li>
+                    <li>
+                        <i class="fas fa-envelope"></i>
+                        <span>info@LuxeFurniture</span>
+                    </li>
+                    <li>
+                        <i class="fas fa-clock"></i>
+                        <span>Mon-Fri: 9AM - 6PM<br>Sat: 10AM - 4PM</span>
+                    </li>
+                </ul>
+            </div>
+            
+            <div class="footer-column">
+                <h3 class="footer-heading">Newsletter</h3>
+                <p>Subscribe to our newsletter for exclusive offers, new collections, and interior design tips.</p>
+                <form class="newsletter-form">
+                    <input type="email" class="newsletter-input" placeholder="Your Email Address" required>
+                    <button type="submit" class="newsletter-btn">Subscribe <i class="fas fa-paper-plane"></i></button>
+                </form>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <div class="footer-bottom-content">
+                <p class="copyright">© 2023 Artisan Furnishings. All Rights Reserved. | <a href="#">Privacy Policy</a> | <a href="#">Terms of Service</a></p>
+            </div>
+        </div>
+    </footer>
+
+
+
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+    <script>
+        // Add interactive wishlist functionality
+        document.querySelectorAll('.wishlist-btn').forEach(btn => {
+            btn.addEventListener('click', function(e) {
+                e.preventDefault();
+                const icon = this.querySelector('i');
+                
+                if (icon.classList.contains('far')) {
+                    icon.classList.remove('far');
+                    icon.classList.add('fas');
+                    this.style.background = 'var(--primary-color)';
+                    this.style.color = 'var(--white)';
+                    
+                    // Add heart animation
+                    this.style.transform = 'scale(1.3)';
+                    setTimeout(() => {
+                        this.style.transform = '';
+                    }, 200);
+                } else {
+                    icon.classList.remove('fas');
+                    icon.classList.add('far');
+                    this.style.background = 'rgba(139, 69, 19, 0.1)';
+                    this.style.color = 'var(--primary-color)';
+                }
+            });
+        });
+
+        // Add to cart animation
+        document.querySelectorAll('.add-to-cart-btn').forEach(btn => {
+            btn.addEventListener('click', function(e) {
+                e.preventDefault();
+                const originalText = this.innerHTML;
+                
+                this.innerHTML = '<i class="fas fa-check me-2"></i>Added!';
+                this.style.background = 'linear-gradient(45deg, #28a745, #20c997)';
+                
+                setTimeout(() => {
+                    this.innerHTML = originalText;
+                    this.style.background = '';
+                }, 2000);
+            });
+        });
+
+        // Product card intersection observer for animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.animationPlayState = 'running';
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.product-card').forEach(card => {
+            observer.observe(card);
+        });
+
+        // Banner CTA button functionality
+        document.querySelector('.banner-cta').addEventListener('click', function() {
+            window.scrollTo({
+                top: document.querySelector('.products-section').offsetTop - 100,
+                behavior: 'smooth'
+            });
+        });
+
+
+
+
+
+
+        // Newsletter form animation
+        document.addEventListener('DOMContentLoaded', function() {
+            const newsletterForm = document.querySelector('.newsletter-form');
+            const newsletterBtn = document.querySelector('.newsletter-btn');
+            
+            newsletterForm.addEventListener('submit', function(e) {
+                e.preventDefault();
+                
+                // Simulate form submission
+                newsletterBtn.innerHTML = '<i class="fas fa-check"></i> Subscribed!';
+                newsletterBtn.style.background = '#28a745';
+                
+                setTimeout(() => {
+                    newsletterBtn.innerHTML = 'Subscribe <i class="fas fa-paper-plane"></i>';
+                    newsletterBtn.style.background = '';
+                    newsletterForm.reset();
+                }, 2000);
+            });
+            
+            // Animate elements on scroll
+            const footerColumns = document.querySelectorAll('.footer-column');
+            
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.style.animationPlayState = 'running';
+                    }
+                });
+            }, { threshold: 0.1 });
+            
+            footerColumns.forEach(column => {
+                observer.observe(column);
+            });
+        });
+    </script>
+</body>
+</html>

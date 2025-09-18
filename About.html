@@ -1,0 +1,1234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Artisan Furnishings | About Us</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+           @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap');
+
+
+           :root {
+      --primary-color: #8B4513;
+      --secondary-color: #D2B48C;
+      --accent-color: #CD853F;
+      --dark-brown: #654321;
+      --cream: #F5F5DC;
+      --white: #FFFFFF;
+      --text-dark: #2C1810;
+      --text-light: #6B4E3D;
+      --gold: #DAA520;
+    }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            line-height: 1.6;
+            background-color: #faf7f2;
+            color: #333;
+            overflow-x: hidden;
+        }
+
+
+
+
+        .footer-container {
+            background: linear-gradient(to bottom, var(--dark-brown), var(--primary-color));
+            color: var(--cream);
+            padding: 60px 0 0;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .footer-wave {
+            position: absolute;
+            top: -5px;
+            left: 0;
+            width: 100%;
+            overflow: hidden;
+            line-height: 0;
+        }
+
+        .footer-wave svg {
+            position: relative;
+            display: block;
+            width: calc(100% + 1.3px);
+            height: 55px;
+        }
+
+        .footer-wave .shape-fill {
+            fill: var(--cream);
+        }
+
+        .footer-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+        }
+
+        .footer-column {
+            padding: 20px;
+            opacity: 0;
+            transform: translateY(30px);
+            animation: fadeInUp 0.8s ease forwards;
+        }
+
+        .footer-column:nth-child(1) { animation-delay: 0.1s; }
+        .footer-column:nth-child(2) { animation-delay: 0.2s; }
+        .footer-column:nth-child(3) { animation-delay: 0.3s; }
+        .footer-column:nth-child(4) { animation-delay: 0.4s; }
+
+        .footer-logo {
+            display: flex;
+            align-items: center;
+            margin-bottom: 20px;
+        }
+
+        .footer-logo-icon {
+            font-size: 2.5rem;
+            color: var(--gold);
+            margin-right: 15px;
+        }
+
+        .footer-logo-text {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 2rem;
+            font-weight: 600;
+            color: var(--cream);
+        }
+
+        .footer-description {
+            font-size: 1rem;
+            margin-bottom: 25px;
+            color: var(--secondary-color);
+            line-height: 1.7;
+        }
+
+        .footer-heading {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 1.5rem;
+            font-weight: 600;
+            margin-bottom: 25px;
+            position: relative;
+            padding-bottom: 10px;
+            color: var(--cream);
+        }
+
+        .footer-heading::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 50px;
+            height: 2px;
+            background: var(--gold);
+            transition: width 0.5s ease;
+        }
+
+        .footer-column:hover .footer-heading::after {
+            width: 100px;
+        }
+
+        .footer-links {
+            list-style: none;
+        }
+
+        .footer-links li {
+            margin-bottom: 15px;
+        }
+
+        .footer-links a {
+            color: var(--secondary-color);
+            text-decoration: none;
+            font-size: 1rem;
+            display: flex;
+            align-items: center;
+            transition: all 0.3s ease;
+        }
+
+        .footer-links a i {
+            margin-right: 10px;
+            color: var(--gold);
+            font-size: 0.9rem;
+            transition: transform 0.3s ease;
+        }
+
+        .footer-links a:hover {
+            color: var(--cream);
+            transform: translateX(5px);
+        }
+
+        .footer-links a:hover i {
+            transform: translateX(3px);
+        }
+
+        .footer-contact-info {
+            list-style: none;
+        }
+
+        .footer-contact-info li {
+            margin-bottom: 20px;
+            display: flex;
+            align-items: flex-start;
+        }
+
+        .footer-contact-info i {
+            color: var(--gold);
+            font-size: 1.2rem;
+            margin-right: 15px;
+            margin-top: 3px;
+        }
+
+        .footer-contact-info span {
+            color: var(--secondary-color);
+            font-size: 1rem;
+            line-height: 1.6;
+        }
+
+        .footer-newsletter p {
+            color: var(--secondary-color);
+            margin-bottom: 20px;
+            font-size: 1rem;
+            line-height: 1.6;
+        }
+
+        .newsletter-form {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        .newsletter-input {
+            padding: 15px;
+            border: none;
+            border-radius: 5px;
+            background: rgba(255, 255, 255, 0.1);
+            color: var(--cream);
+            font-family: 'Inter', sans-serif;
+            transition: all 0.3s ease;
+        }
+
+        .newsletter-input:focus {
+            outline: none;
+            background: rgba(255, 255, 255, 0.15);
+            box-shadow: 0 0 0 2px var(--gold);
+        }
+
+        .newsletter-input::placeholder {
+            color: var(--secondary-color);
+        }
+
+        .newsletter-btn {
+            padding: 15px;
+            border: none;
+            border-radius: 5px;
+            background: var(--gold);
+            color: var(--text-dark);
+            font-family: 'Inter', sans-serif;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .newsletter-btn i {
+            margin-left: 8px;
+        }
+
+        .newsletter-btn:hover {
+            background: var(--accent-color);
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+        }
+
+        .social-links {
+            display: flex;
+            gap: 15px;
+            margin-top: 25px;
+        }
+
+        .social-link {
+            width: 45px;
+            height: 45px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.1);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--cream);
+            font-size: 1.2rem;
+            transition: all 0.3s ease;
+        }
+
+        .social-link:hover {
+            background: var(--gold);
+            color: var(--text-dark);
+            transform: translateY(-5px);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+        }
+
+        .footer-bottom {
+            background: var(--dark-brown);
+            padding: 25px 0;
+            margin-top: 60px;
+            text-align: center;
+            position: relative;
+        }
+
+        .footer-bottom::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80%;
+            height: 1px;
+            background: linear-gradient(to right, transparent, var(--gold), transparent);
+        }
+
+        .footer-bottom-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .payment-methods {
+            display: flex;
+            gap: 15px;
+            margin-bottom: 15px;
+        }
+
+        .payment-icon {
+            font-size: 1.8rem;
+            color: var(--secondary-color);
+            transition: all 0.3s ease;
+        }
+
+        .payment-icon:hover {
+            color: var(--gold);
+            transform: translateY(-3px);
+        }
+
+        .copyright {
+            color: var(--secondary-color);
+            font-size: 0.9rem;
+        }
+
+        .copyright a {
+            color: var(--gold);
+            text-decoration: none;
+            transition: all 0.3s ease;
+        }
+
+        .copyright a:hover {
+            text-decoration: underline;
+        }
+
+        /* Animations */
+        @keyframes fadeInUp {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* Responsive design */
+        @media (max-width: 992px) {
+            .footer-content {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 768px) {
+            .footer-content {
+                grid-template-columns: 1fr;
+                gap: 30px;
+            }
+            
+            .footer-column {
+                text-align: center;
+            }
+            
+            .footer-heading::after {
+                left: 50%;
+                transform: translateX(-50%);
+            }
+            
+            .footer-logo {
+                justify-content: center;
+            }
+            
+            .social-links {
+                justify-content: center;
+            }
+            
+            .footer-bottom-content {
+                flex-direction: column;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .footer-container {
+                padding: 40px 0 0;
+            }
+            
+            .footer-content {
+                padding: 0 15px;
+            }
+            
+            .footer-logo-text {
+                font-size: 1.8rem;
+            }
+            
+            .footer-heading {
+                font-size: 1.3rem;
+            }
+            
+            .newsletter-form {
+                flex-direction: column;
+            }
+        }
+
+
+        /* Navbar Styling */
+    .custom-navbar {
+      background: linear-gradient(135deg, rgba(255,255,255,0.95) 0%, rgba(245,245,220,0.95) 100%);
+      backdrop-filter: blur(20px);
+      border: none;
+      box-shadow: 0 8px 32px rgba(139, 69, 19, 0.1);
+      position: fixed;
+      top: 0;
+      width: 100%;
+      z-index: 1000;
+      transition: all 0.6s cubic-bezier(0.25, 0.8, 0.25, 1);
+      padding: 1rem 0;
+    }
+
+    .navbar-scrolled {
+      padding: 0.5rem 0;
+      background: linear-gradient(135deg, rgba(255,255,255,0.98) 0%, rgba(245,245,220,0.98) 100%);
+      box-shadow: 0 12px 40px rgba(139, 69, 19, 0.15);
+    }
+
+    .navbar-brand {
+      font-family: 'Playfair Display', serif;
+      font-weight: 700;
+      font-size: 2rem;
+      color: var(--primary-color) !important;
+      text-decoration: none;
+      position: relative;
+      transition: all 0.4s ease;
+    }
+
+    .navbar-brand:hover {
+      transform: translateY(-2px);
+      color: var(--dark-brown) !important;
+    }
+
+    .navbar-brand::after {
+      content: '';
+      position: absolute;
+      bottom: -5px;
+      left: 0;
+      width: 0;
+      height: 3px;
+      background: linear-gradient(45deg, var(--gold), var(--accent-color));
+      transition: width 0.4s ease;
+    }
+
+    .navbar-brand:hover::after {
+      width: 100%;
+    }
+
+    .navbar-nav .nav-item {
+      margin: 0 0.5rem;
+      position: relative;
+    }
+
+    
+
+    .navbar-nav .nav-link {
+      font-weight: 500;
+      color: var(--text-dark) !important;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      padding: 0.75rem 1.25rem !important;
+      border-radius: 25px;
+      transition: all 0.4s cubic-bezier(0.25, 0.8, 0.25, 1);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .navbar-nav .nav-link::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: -100%;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(45deg, var(--primary-color), var(--accent-color));
+      transition: left 0.4s ease;
+      z-index: -1;
+    }
+
+    .navbar-nav .nav-link:hover {
+      color: var(--white) !important;
+      transform: translateY(-3px);
+      box-shadow: 0 8px 25px rgba(139, 69, 19, 0.3);
+    }
+
+    .navbar-nav .nav-link:hover::before {
+      left: 0;
+    }
+
+    .navbar-nav .nav-link.active {
+      background: linear-gradient(45deg, var(--primary-color), var(--accent-color));
+      color: var(--white) !important;
+      box-shadow: 0 6px 20px rgba(139, 69, 19, 0.25);
+    }
+
+    .dropdown-menu {
+      background: var(--white);
+      border: none;
+      border-radius: 15px;
+      box-shadow: 0 20px 60px rgba(139, 69, 19, 0.15);
+      margin-top: 1rem;
+      padding: 1rem 0;
+      opacity: 0;
+      transform: translateY(-20px) scale(0.95);
+      transition: all 0.4s cubic-bezier(0.25, 0.8, 0.25, 1);
+      backdrop-filter: blur(20px);
+    }
+
+    .dropdown-menu.show {
+      opacity: 1;
+      transform: translateY(0) scale(1);
+    }
+
+    .dropdown-item {
+      padding: 0.75rem 1.5rem;
+      font-weight: 500;
+      color: var(--text-dark);
+      transition: all 0.3s ease;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .dropdown-item::before {
+      content: '';
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 4px;
+      height: 100%;
+      background: var(--gold);
+      transform: scaleY(0);
+      transition: transform 0.3s ease;
+    }
+
+    .dropdown-item:hover {
+      background: linear-gradient(45deg, var(--secondary-color), var(--cream));
+      color: var(--primary-color);
+      padding-left: 2rem;
+    }
+
+    .dropdown-item:hover::before {
+      transform: scaleY(1);
+    }
+
+    .navbar-toggler {
+      border: none;
+      padding: 0.5rem;
+      border-radius: 8px;
+      background: var(--secondary-color);
+      transition: all 0.3s ease;
+    }
+
+    .navbar-toggler:hover {
+      background: var(--accent-color);
+      transform: rotate(90deg);
+    }
+
+    .navbar-toggler-icon {
+      background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba%2844, 24, 16, 1%29' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='m4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+    }
+        
+        .hero-section {
+            position: relative;
+            width: 100%;
+            height: 90vh;
+            overflow: hidden;
+        }
+        
+        .hero-image {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+            transition: transform 1.2s ease;
+        }
+        
+        .hero-section:hover .hero-image {
+            transform: scale(1.05);
+        }
+        
+        .hero-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.4);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: white;
+            padding: 0 20px;
+        }
+        
+        .hero-title {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 4.5rem;
+            font-weight: 600;
+            margin-bottom: 1rem;
+            opacity: 0;
+            transform: translateY(30px);
+            animation: fadeInUp 1s ease forwards 0.5s;
+        }
+        
+        .hero-subtitle {
+            font-size: 1.5rem;
+            font-weight: 300;
+            max-width: 700px;
+            margin-bottom: 2rem;
+            opacity: 0;
+            transform: translateY(30px);
+            animation: fadeInUp 1s ease forwards 0.8s;
+        }
+        
+        .about-section {
+            max-width: 1200px;
+            margin: 80px auto;
+            padding: 60px 40px;
+            background: #ffffff;
+            border-radius: 12px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+            transition: transform 0.4s ease, box-shadow 0.4s ease;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .about-section::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 5px;
+            height: 100%;
+            background: #c19a6b;
+            transform: scaleY(0);
+            transition: transform 0.8s ease;
+        }
+        
+        .about-section:hover::before {
+            transform: scaleY(1);
+        }
+        
+        .about-section:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.12);
+        }
+        
+        .about-section h2 {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 2.8rem;
+            margin-bottom: 25px;
+            color: #2c1810;
+            position: relative;
+            padding-bottom: 15px;
+            opacity: 0;
+            transform: translateX(-30px);
+            animation: fadeInLeft 1s ease forwards;
+        }
+        
+        .about-section h2::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 80px;
+            height: 3px;
+            background: #c19a6b;
+            transition: width 0.5s ease;
+        }
+        
+        .about-section:hover h2::after {
+            width: 150px;
+        }
+        
+        .about-section p {
+            font-size: 1.1rem;
+            color: #555;
+            text-align: justify;
+            margin-bottom: 20px;
+            line-height: 1.8;
+            opacity: 0;
+            transform: translateY(20px);
+            animation: fadeInUp 1s ease forwards 0.5s;
+        }
+        
+        .values-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin-top: 50px;
+        }
+        
+        .value-item {
+            text-align: center;
+            padding: 30px 20px;
+            background: #f8f4ee;
+            border-radius: 10px;
+            transition: all 0.4s ease;
+            opacity: 0;
+            transform: translateY(30px);
+            animation: fadeInUp 1s ease forwards;
+        }
+        
+        .value-item:nth-child(1) { animation-delay: 0.2s; }
+        .value-item:nth-child(2) { animation-delay: 0.4s; }
+        .value-item:nth-child(3) { animation-delay: 0.6s; }
+        
+        .value-item:hover {
+            transform: translateY(-10px);
+            background: #f0e6d9;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+        }
+        
+        .value-icon {
+            font-size: 2.5rem;
+            color: #c19a6b;
+            margin-bottom: 20px;
+        }
+        
+        .value-item h3 {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 1.8rem;
+            margin-bottom: 15px;
+            color: #2c1810;
+        }
+        
+        .value-item p {
+            font-size: 1rem;
+            color: #666;
+            text-align: center;
+        }
+        
+        .team-section {
+            max-width: 1200px;
+            margin: 80px auto;
+            padding: 60px 40px;
+            background: #ffffff;
+            border-radius: 12px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+            text-align: center;
+        }
+        
+        .team-section h2 {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 2.8rem;
+            margin-bottom: 50px;
+            color: #2c1810;
+            position: relative;
+            padding-bottom: 15px;
+            display: inline-block;
+        }
+        
+        .team-section h2::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 3px;
+            background: #c19a6b;
+        }
+        
+        .team-members {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+            margin-top: 30px;
+        }
+        
+        .member {
+            background: #f8f4ee;
+            border-radius: 12px;
+            padding: 30px 20px;
+            text-align: center;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.06);
+            transition: all 0.4s ease;
+            opacity: 0;
+            transform: translateY(30px);
+            animation: fadeInUp 1s ease forwards;
+        }
+        
+        .member:nth-child(1) { animation-delay: 0.2s; }
+        .member:nth-child(2) { animation-delay: 0.4s; }
+        .member:nth-child(3) { animation-delay: 0.6s; }
+        .member:nth-child(4) { animation-delay: 0.8s; }
+        
+        .member:hover {
+            transform: translateY(-10px) scale(1.02);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+            background: #f0e6d9;
+        }
+        
+        .member-img {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin: 0 auto 20px;
+            border: 4px solid #c19a6b;
+            transition: all 0.4s ease;
+        }
+        
+        .member:hover .member-img {
+            transform: scale(1.1);
+            border-color: #a5825d;
+        }
+        
+        .member h3 {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 1.6rem;
+            margin-bottom: 8px;
+            color: #2c1810;
+        }
+        
+        .member-role {
+            font-size: 1rem;
+            color: #c19a6b;
+            font-weight: 500;
+            margin-bottom: 15px;
+        }
+        
+        .member-social {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin-top: 15px;
+        }
+        
+        .social-icon {
+            width: 36px;
+            height: 36px;
+            border-radius: 50%;
+            background: #e8dac8;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #2c1810;
+            transition: all 0.3s ease;
+        }
+        
+        .social-icon:hover {
+            background: #c19a6b;
+            color: white;
+            transform: translateY(-3px);
+        }
+        
+        /* Animations */
+        @keyframes fadeInUp {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        @keyframes fadeInLeft {
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+        
+        /* Responsive design */
+        @media (max-width: 992px) {
+            .hero-title {
+                font-size: 3.5rem;
+            }
+            
+            .hero-subtitle {
+                font-size: 1.2rem;
+            }
+            
+            .about-section, .team-section {
+                padding: 40px 30px;
+                margin: 60px 20px;
+            }
+            
+            .about-section h2, .team-section h2 {
+                font-size: 2.4rem;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .hero-title {
+                font-size: 2.8rem;
+            }
+            
+            .hero-subtitle {
+                font-size: 1.1rem;
+            }
+            
+            .about-section, .team-section {
+                padding: 30px 20px;
+                margin: 40px 15px;
+            }
+            
+            .about-section h2, .team-section h2 {
+                font-size: 2rem;
+            }
+            
+            .values-grid, .team-members {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+            
+            .hero-section {
+                height: 60vh;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            .hero-title {
+                font-size: 2.2rem;
+            }
+            
+            .hero-subtitle {
+                font-size: 1rem;
+            }
+            
+            .about-section h2, .team-section h2 {
+                font-size: 1.8rem;
+            }
+            
+            .about-section p {
+                font-size: 1rem;
+            }
+            
+            .hero-section {
+                height: 50vh;
+            }
+        }
+    </style>
+</head>
+<body>
+
+
+
+
+
+
+  <nav class="navbar navbar-expand-lg custom-navbar">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="index.html">
+      <i class="fas fa-couch me-2"></i>LuxeFurniture
+    </a>
+    
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent" aria-controls="navbarContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    
+    <div class="collapse navbar-collapse" id="navbarContent">
+  <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+    <li class="nav-item">
+      <a class="nav-link active" href="index.html">Home</a>
+    </li>
+    <li class="nav-item">
+      <a class="nav-link" href="#collection">Collections</a>
+    </li>
+    <li class="nav-item dropdown">
+      <a class="nav-link dropdown-toggle" href="#" id="productsDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+        Categories
+      </a>
+      <ul class="dropdown-menu" aria-labelledby="productsDropdown">
+        <li><a class="dropdown-item" href="chair.html"><i class=""></i>CHAIR</a></li>
+        <li><a class="dropdown-item" href="sofa.html"><i class=""></i>SOFA</a></li>
+        <li><a class="dropdown-item" href="divider.html"><i class=""></i>DIVIDER</a></li>
+        <li><a class="dropdown-item" href="table.html"><i class=""></i>TABLE</a></li>
+      </ul>
+    </li>
+    <li class="nav-item">
+      <a class="nav-link" href="about.html">About</a>
+    </li>
+    <li class="nav-item">
+      <a class="nav-link" href="contact.html">Contact</a>
+    </li>
+  </ul>
+</div>
+
+  </div>
+</nav>
+
+
+  
+
+
+
+    <section class="hero-section">
+        <img src="assets/89813222-modern-solutions-letter-r-logo-flat-design-for-branding.jpg" alt="Artisan Furniture Workshop" class="hero-image">
+        <div class="hero-overlay">
+            <h1 class="hero-title">Crafting Comfort, Creating Legacy</h1>
+            <p class="hero-subtitle">For over three decades, Artisan Furnishings has transformed houses into homes with our handcrafted furniture pieces</p>
+        </div>
+    </section>
+    
+    <div class="about-section">
+        <h2>Our Heritage</h2>
+        <p>
+            Founded in 1990, Artisan Furnishings began as a small workshop with a simple vision: to create furniture that stands the test of time, both in quality and design. What started as a family passion project has evolved into a renowned furniture brand known for exceptional craftsmanship and attention to detail.
+        </p>
+        <p>
+            Each piece in our collection carries the legacy of traditional woodworking techniques combined with contemporary design sensibilities. We source only the finest materials—sustainably harvested hardwoods, premium upholstery fabrics, and artisanal finishes—to ensure that every item becomes a cherished part of your home.
+        </p>
+        <p>
+            Today, we continue to honor our founding principles while innovating for the modern home. Our team of master craftsmen, designers, and artisans work together to create furniture that doesn't just fill spaces but enhances lives.
+        </p>
+        
+        <div class="values-grid">
+            <div class="value-item">
+                <div class="value-icon">
+                    <i class="fas fa-hands"></i>
+                </div>
+                <h3>Artisan Craftsmanship</h3>
+                <p>Each piece is meticulously handcrafted by skilled artisans with decades of experience</p>
+            </div>
+            <div class="value-item">
+                <div class="value-icon">
+                    <i class="fas fa-leaf"></i>
+                </div>
+                <h3>Sustainable Practices</h3>
+                <p>We prioritize environmentally responsible sourcing and manufacturing processes</p>
+            </div>
+            <div class="value-item">
+                <div class="value-icon">
+                    <i class="fas fa-medal"></i>
+                </div>
+                <h3>Timeless Quality</h3>
+                <p>Our furniture is built to last for generations, using time-honored construction techniques</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="about-section">
+        <h2>Our Philosophy</h2>
+        <p>
+            At Artisan Furnishings, we believe that furniture should do more than just serve a function—it should tell a story, evoke emotion, and create connection. Our design philosophy centers around the idea that well-crafted furniture transforms living spaces into environments of comfort, beauty, and inspiration.
+        </p>
+        <p>
+            We draw inspiration from both classic and contemporary design traditions, creating pieces that feel both timeless and of-the-moment. Every curve, joint, and finish is thoughtfully considered to ensure that our furniture not only looks beautiful but feels right in your home.
+        </p>
+        <p>
+            Beyond aesthetics, we're committed to ethical manufacturing practices, supporting local craftspeople, and minimizing our environmental footprint. When you choose Artisan Furnishings, you're investing in more than just furniture—you're supporting a tradition of excellence and a commitment to better living.
+        </p>
+    </div>
+
+    <div class="about-section">
+        <h2>Our Commitment</h2>
+        <p>
+            Our mission extends beyond creating beautiful furniture. We're dedicated to enhancing the lives of our customers by providing pieces that encourage gathering, conversation, and comfort. We understand that your home is your sanctuary, and we strive to furnish it with pieces that reflect your personality and values.
+        </p>
+        <p>
+            From the initial design concept to the final finish, we maintain rigorous quality standards. Each piece undergoes multiple quality checks to ensure it meets our exacting standards for durability, comfort, and beauty. We stand behind our products with comprehensive warranties and exceptional customer service.
+        </p>
+        <p>
+            As we look to the future, we remain committed to innovation while staying true to our artisanal roots. We continue to explore new materials, techniques, and designs that push the boundaries of what furniture can be while maintaining the craftsmanship that defines us.
+        </p>
+    </div>
+
+    <div class="team-section">
+        <h2>Meet Our Artisans</h2>
+        <div class="team-members">
+            <div class="member">
+                <img src="./Assets/Letter H.jpeg" alt="Hamza Nouman Khan" class="member-img">
+                <h3>Hamza Nouman Khan</h3>
+                <p class="member-role">Founder & Master Craftsman</p>
+                <p>With over 30 years of woodworking experience, Hamza leads our design vision</p>
+            </div>
+            <div class="member">
+                <img src="./Assets/f241d2c3-2a08-420a-8e83-e5be955353ab.jpeg" alt="Asad Khan" class="member-img">
+                <h3>Asad Khan</h3>
+                <p class="member-role">Creative Director</p>
+                <p>Asad brings innovative design concepts that blend tradition with modernity</p>
+            </div>
+            <div class="member">
+                <img src="./Assets/d78c37ac-38da-40f9-841a-9c47aa8b18e9.jpeg" alt="Rahim" class="member-img">
+                <h3>Rahim</h3>
+                <p class="member-role">Head of Production</p>
+                <p>Rahim ensures every piece meets our exacting standards of quality and craftsmanship</p>
+            </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+
+    <footer class="footer-container">
+        <div class="footer-wave">
+            <svg data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" preserveAspectRatio="none">
+                <path d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V0H0V27.35A600.21,600.21,0,0,0,321.39,56.44Z" class="shape-fill"></path>
+            </svg>
+        </div>
+        
+        <div class="footer-content">
+            <div class="footer-column">
+                <div class="footer-logo">
+                    <div class="footer-logo-icon">
+                        <i class="fas fa-chair"></i>
+                    </div>
+                    <div class="footer-logo-text">LuxeFurniture</div>
+                </div>
+                <p class="footer-description">
+                    Crafting exceptional furniture. We create pieces that become part of your family's story, blending traditional craftsmanship with contemporary design.
+                </p>
+                <div class="social-links">
+                    <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-pinterest-p"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-column">
+                <h3 class="footer-heading">Quick Links</h3>
+                <ul class="footer-links">
+                    <li><a href="./index.html"><i class="fas fa-chevron-right"></i> Home</a></li>
+                    <li><a href="./Collecton.html"><i class="fas fa-chevron-right"></i> Collections</a></li>
+                    <li><a href="./Contact.html"><i class="fas fa-chevron-right"></i> Contact Us</a></li>
+                    <li><a href="./About.html"><i class="fas fa-chevron-right"></i> About Us</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-column">
+                <h3 class="footer-heading">Contact Info</h3>
+                <ul class="footer-contact-info">
+                    <li>
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>123 Furniture Lane, Design District<br></span>
+                    </li>
+                    <li>
+                        <i class="fas fa-phone"></i>
+                        <span>+92 334444888</span>
+                    </li>
+                    <li>
+                        <i class="fas fa-envelope"></i>
+                        <span>info@LuxeFurniture.com</span>
+                    </li>
+                    <li>
+                        <i class="fas fa-clock"></i>
+                        <span>Mon-Fri: 9AM - 6PM<br>Sat: 10AM - 4PM</span>
+                    </li>
+                </ul>
+            </div>
+            
+            <div class="footer-column">
+                <h3 class="footer-heading">Newsletter</h3>
+                <p>Subscribe to our newsletter for exclusive offers, new collections, and interior design tips.</p>
+                <form class="newsletter-form">
+                    <input type="email" class="newsletter-input" placeholder="Your Email Address" required>
+                    <button type="submit" class="newsletter-btn">Subscribe <i class="fas fa-paper-plane"></i></button>
+                </form>
+            </div>
+        </div>
+        
+        
+                <p class="copyright">© 2025 LuxeFurniture. All Rights Reserved. | <a href="#"></a> | <a href="#"></a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Add scroll animations
+        document.addEventListener('DOMContentLoaded', function() {
+            const aboutSections = document.querySelectorAll('.about-section');
+            
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.style.animationPlayState = 'running';
+                    }
+                });
+            }, { threshold: 0.1 });
+            
+            aboutSections.forEach(section => {
+                observer.observe(section);
+            });
+        });
+
+
+
+
+         // Newsletter form animation
+        document.addEventListener('DOMContentLoaded', function() {
+            const newsletterForm = document.querySelector('.newsletter-form');
+            const newsletterBtn = document.querySelector('.newsletter-btn');
+            
+            newsletterForm.addEventListener('submit', function(e) {
+                e.preventDefault();
+                
+                // Simulate form submission
+                newsletterBtn.innerHTML = '<i class="fas fa-check"></i> Subscribed!';
+                newsletterBtn.style.background = '#28a745';
+                
+                setTimeout(() => {
+                    newsletterBtn.innerHTML = 'Subscribe <i class="fas fa-paper-plane"></i>';
+                    newsletterBtn.style.background = '';
+                    newsletterForm.reset();
+                }, 2000);
+            });
+            
+            // Animate elements on scroll
+            const footerColumns = document.querySelectorAll('.footer-column');
+            
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.style.animationPlayState = 'running';
+                    }
+                });
+            }, { threshold: 0.1 });
+            
+            footerColumns.forEach(column => {
+                observer.observe(column);
+            });
+        });
+    </script>
+</body>
+</html>
